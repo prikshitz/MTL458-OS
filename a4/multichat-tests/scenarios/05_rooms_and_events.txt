@@ -1,0 +1,77 @@
+# Room placement (fewest rooms, lowest id), event numbering, LEAVE, rejoin, disconnect events
+# config: -w 3 -t 2 -q 4 -o 1048576
+c1 connect
+c2 connect
+c3 connect
+c1> NICK a
+  c1< OK NICK
+c2> NICK b
+  c2< OK NICK
+c3> NICK c
+  c3< OK NICK
+c1> JOIN r0
+  c1< OK JOIN r0 0
+  c1< EVENT r0 1 JOIN a
+c1> JOIN r1
+  c1< OK JOIN r1 1
+  c1< EVENT r1 1 JOIN a
+c1> JOIN r2
+  c1< OK JOIN r2 2
+  c1< EVENT r2 1 JOIN a
+c2> JOIN r3
+  c2< OK JOIN r3 0
+  c2< EVENT r3 1 JOIN b
+c2> JOIN r0
+  c1< EVENT r0 2 JOIN b
+  c2< OK JOIN r0 0
+  c2< EVENT r0 2 JOIN b
+c2> JOIN r0
+  c2< ERR JOIN already_member
+c3> JOIN r0
+  c1< EVENT r0 3 JOIN c
+  c2< EVENT r0 3 JOIN c
+  c3< OK JOIN r0 0
+  c3< EVENT r0 3 JOIN c
+c3> SAY r0 hello everyone
+  c1< EVENT r0 4 MSG c hello everyone
+  c2< EVENT r0 4 MSG c hello everyone
+  c3< OK SAY r0 4
+  c3< EVENT r0 4 MSG c hello everyone
+c2> LEAVE r0
+  c1< EVENT r0 5 LEAVE b
+  c2< OK LEAVE r0
+  c2< EVENT r0 5 LEAVE b
+  c3< EVENT r0 5 LEAVE b
+c2> SAY r0 am I in?
+  c2< ERR SAY not_member
+c2> LEAVE r0
+  c2< ERR LEAVE not_member
+c3> SAY r0 b left
+  c1< EVENT r0 6 MSG c b left
+  c3< OK SAY r0 6
+  c3< EVENT r0 6 MSG c b left
+c2> JOIN r0
+  c1< EVENT r0 7 JOIN b
+  c2< OK JOIN r0 0
+  c2< EVENT r0 7 JOIN b
+  c3< EVENT r0 7 JOIN b
+c1 close
+  ~any-order
+  c2< EVENT r0 8 LEAVE a
+  c3< EVENT r0 8 LEAVE a
+c2> NICK a
+  c2< ERR NICK already_registered
+c4 connect
+c4> NICK a
+  c4< OK NICK
+c4> JOIN r4
+  c4< OK JOIN r4 1
+  c4< EVENT r4 1 JOIN a
+!shutdown
+  c2< BYE
+  c2<< EOF
+  c3< BYE
+  c3<< EOF
+  c4< BYE
+  c4<< EOF
+  exit 0

@@ -1,0 +1,23 @@
+# Handout Part 5 example: kill worker 0, alice gets RESET general and can rejoin
+# config: -w 2 -t 4 -q 64 -o 1048576
+c1 connect
+c1> NICK alice
+  c1< OK NICK
+c1> JOIN general
+  c1< OK JOIN general 0
+  c1< EVENT general 1 JOIN alice
+c1> JOIN music
+  c1< OK JOIN music 1
+  c1< EVENT music 1 JOIN alice
+!kill 0
+  c1< RESET general
+c1> JOIN general
+  c1< OK JOIN general 0
+  c1< EVENT general 1 JOIN alice
+c1> SAY music still here
+  c1< OK SAY music 2
+  c1< EVENT music 2 MSG alice still here
+!shutdown
+  c1< BYE
+  c1<< EOF
+  exit 0

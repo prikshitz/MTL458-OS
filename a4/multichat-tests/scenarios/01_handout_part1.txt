@@ -1,0 +1,37 @@
+# Handout Part 1 example (alice = c1, bob = c2)
+# config: -w 2 -t 4 -q 64 -o 1048576
+c1 connect
+c2 connect
+c1> NICK alice
+  c1< OK NICK
+c2> NICK alice
+  c2< ERR NICK taken
+c2> NICK bob
+  c2< OK NICK
+c1> JOIN general
+  c1< OK JOIN general 0
+  c1< EVENT general 1 JOIN alice
+c2> JOIN general
+  c1< EVENT general 2 JOIN bob
+  c2< OK JOIN general 0
+  c2< EVENT general 2 JOIN bob
+c2> JOIN music
+  c2< OK JOIN music 1
+  c2< EVENT music 1 JOIN bob
+c1> SAY general hi bob
+  c1< OK SAY general 3
+  c1< EVENT general 3 MSG alice hi bob
+  c2< EVENT general 3 MSG alice hi bob
+c1> SAY music hello
+  c1< ERR SAY not_member
+c2> TELL alice see you
+  c1< PRIV bob see you
+  c2< OK TELL
+c1> QUIT
+  c1< OK QUIT
+  c1<< EOF
+  c2< EVENT general 4 LEAVE alice
+!shutdown
+  c2< BYE
+  c2<< EOF
+  exit 0

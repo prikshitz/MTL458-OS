@@ -1,0 +1,71 @@
+# Commands before NICK, unknown commands, invalid words, case sensitivity
+# config: -w 1 -t 2 -q 4 -o 1048576
+c1 connect
+c1>
+  c1< ERR ? unknown
+c1> nick alice
+  c1< ERR ? unknown
+c1>  NICK alice
+  c1< ERR ? unknown
+c1> JOIN general
+  c1< ERR JOIN not_registered
+c1> SAY general hi
+  c1< ERR SAY not_registered
+c1> LEAVE
+  c1< ERR LEAVE not_registered
+c1> TELL bob hi
+  c1< ERR TELL not_registered
+c1> GET general a
+  c1< ERR GET not_registered
+c1> PUT general a
+  c1< ERR PUT not_registered
+c1> PUT general a 3 |hex=616263
+  c1< ERR PUT not_registered
+c1> QUIT now
+  c1< ERR QUIT invalid
+c1> NICK
+  c1< ERR NICK invalid
+c1> NICK a b
+  c1< ERR NICK invalid
+c1> NICK abcdefghijklmnopq
+  c1< ERR NICK invalid
+c1> NICK a-b
+  c1< ERR NICK invalid
+c1> NICK abcdefghijklmnop
+  c1< OK NICK
+c1> NICK bad!
+  c1< ERR NICK invalid
+c1> NICK other
+  c1< ERR NICK already_registered
+c1> JOIN
+  c1< ERR JOIN invalid
+c1> JOIN a b
+  c1< ERR JOIN invalid
+c1> JOIN  a
+  c1< ERR JOIN invalid
+c1> JOIN rrrrrrrrrrrrrrrrr
+  c1< ERR JOIN invalid
+c1> LEAVE nosuch
+  c1< ERR LEAVE not_member
+c1> SAY nosuch hi
+  c1< ERR SAY not_member
+c1> SAY nosuch
+  c1< ERR SAY invalid
+c1> GET nosuch f
+  c1< ERR GET not_member
+c1> GET nosuch .f
+  c1< ERR GET invalid
+c1> GET nosuch
+  c1< ERR GET invalid
+c1> TELL nobody hi
+  c1< ERR TELL no_such_user
+c1> TELL nobody
+  c1< ERR TELL invalid
+c1> TELL abcdefghijklmnop  two spaces kept
+  c1< OK TELL
+  c1< PRIV abcdefghijklmnop  two spaces kept
+c1> QUIT
+  c1< OK QUIT
+  c1<< EOF
+!shutdown
+  exit 0

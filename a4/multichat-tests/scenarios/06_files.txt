@@ -1,0 +1,60 @@
+# File sharing: empty file, multi-chunk file, errors, leading zeros, non-member, bad sizes
+# config: -w 2 -t 4 -q 8 -o 1048576
+c1 connect
+c2 connect
+c1> NICK up
+  c1< OK NICK
+c2> NICK down
+  c2< OK NICK
+c1> JOIN files
+  c1< OK JOIN files 0
+  c1< EVENT files 1 JOIN up
+c1> PUT files empty.txt 0
+  c1< OK PUT files empty.txt
+  c1< EVENT files 2 FILE up empty.txt 0
+c1> GET files empty.txt
+  c1< OK GET files empty.txt
+c2> GET files empty.txt
+  c2< ERR GET not_member
+c2> PUT files x 3 |hex=616263
+  c2< ERR PUT not_member
+c2> PUT nosuchroom x 3 |hex=616263
+  c2< ERR PUT not_member
+c1> PUT files .hidden 3 |hex=616263
+  c1< ERR PUT invalid
+c1> PUT files bad/name 3 |hex=616263
+  c1< ERR PUT invalid
+c1> PUT files a 1 2
+  c1< ERR PUT invalid
+c1> PUT files a
+  c1< ERR PUT invalid
+c1> PUT files zeros 0005 |hex=3030303030
+  c1< OK PUT files zeros
+  c1< EVENT files 3 FILE up zeros 5
+c2> JOIN files
+  c1< EVENT files 4 JOIN down
+  c2< OK JOIN files 0
+  c2< EVENT files 4 JOIN down
+c1> PUT files big.bin 200000 |rand=99:200000
+  c1< OK PUT files big.bin
+  c1< EVENT files 5 FILE up big.bin 200000
+  c2< EVENT files 5 FILE up big.bin 200000
+c2> GET files big.bin
+  c2< DATA files big.bin size=200000 md5=4d233b97786a86c44ff97f77bf2df881
+  c2< OK GET files big.bin
+c2> GET files nope
+  c2< ERR GET no_such_file
+c2> PUT files big.bin 1 |hex=41
+  c2< ERR PUT exists
+c2> PUT files -5
+  c2< ERR PUT invalid
+c2> PUT files f -5
+  c2<< EOF
+  c1< EVENT files 6 LEAVE down
+!shutdown
+  c1< BYE
+  c1<< EOF
+  exit 0
+  disk files/empty.txt size=0 md5=d41d8cd98f00b204e9800998ecf8427e
+  disk files/zeros size=5 md5=dcddb75469b4b4875094e14561e573d8
+  disk files/big.bin size=200000 md5=4d233b97786a86c44ff97f77bf2df881

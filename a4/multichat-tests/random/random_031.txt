@@ -1,0 +1,1496 @@
+# random scenario, seed 31, 600 steps
+# config: -w 1 -t 8 -q 1 -o 1048576 -s 0
+c1 connect
+c1> NICK dave
+  c1< OK NICK
+c1> JOIN games
+  c1< OK JOIN games 0
+  c1< EVENT games 1 JOIN dave
+c1> TELL dave zAQYU; A\B1 ?(hgxTrAsW l 4>BA3VyQ< 9fHR Q]Y9<
+  c1< OK TELL
+  c1< PRIV dave zAQYU; A\B1 ?(hgxTrAsW l 4>BA3VyQ< 9fHR Q]Y9<
+c1> GET games bad/x
+  c1< ERR GET invalid
+c1> JOIN games
+  c1< ERR JOIN already_member
+c1> say general hi
+  c1< ERR ? unknown
+c1> GET games bad/x
+  c1< ERR GET invalid
+c1> JOIN general
+  c1< OK JOIN general 0
+  c1< EVENT general 1 JOIN dave
+c1> PUT R_2 data.bin 40 |hex=fb1339f846fe0c82faf0b2790531c090e45a17433f196962985ee8cd7463ec9defa644be3fb16295
+  c1< ERR PUT not_member
+c1> PUT games x-y_z 2563 |rand=3100001:2563
+  c1< OK PUT games x-y_z
+  c1< EVENT games 2 FILE dave x-y_z 2563
+c1> JOIN r1
+  c1< OK JOIN r1 0
+  c1< EVENT r1 1 JOIN dave
+c1> SAY
+  c1< ERR SAY invalid
+c1> NICK dave
+  c1< ERR NICK already_registered
+c1> say general hi
+  c1< ERR ? unknown
+c1> GET general a
+  c1< ERR GET no_such_file
+c1> JOIN R_2
+  c1< OK JOIN R_2 0
+  c1< EVENT R_2 1 JOIN dave
+c1> SAY general g]F=Eg0 In(hPF 2sgNOf0C 4*sjc@84I
+  c1< OK SAY general 2
+  c1< EVENT general 2 MSG dave g]F=Eg0 In(hPF 2sgNOf0C 4*sjc@84I
+c1> SAY r1 "Xz1Ch e05Zr%O2 )Gl6 r N=zq<W7DJR 1OI;4/ Rix>CHv
+  c1< OK SAY r1 2
+  c1< EVENT r1 2 MSG dave "Xz1Ch e05Zr%O2 )Gl6 r N=zq<W7DJR 1OI;4/ Rix>CHv
+c1> SAY games Ts-39thG PON(hPp-=' ($}{ Hr* X;4*O ~Hj<'vt-s8 \+s26xw6$ `{T
+  c1< OK SAY games 3
+  c1< EVENT games 3 MSG dave Ts-39thG PON(hPp-=' ($}{ Hr* X;4*O ~Hj<'vt-s8 \+s26xw6$ `{T
+c1> LEAVE general
+  c1< OK LEAVE general
+  c1< EVENT general 3 LEAVE dave
+c1> JOIN games
+  c1< ERR JOIN already_member
+c1> GET R_2 README
+  c1< ERR GET no_such_file
+c1> JOIN zzzzzzzzzzzzzzzz
+  c1< OK JOIN zzzzzzzzzzzzzzzz 0
+  c1< EVENT zzzzzzzzzzzzzzzz 1 JOIN dave
+c1> JOIN r1
+  c1< ERR JOIN already_member
+c1> GET zzzzzzzzzzzzzzzz b.tar.gz
+  c1< ERR GET no_such_file
+c1> PUT r1 data.bin 7 |hex=a67d7ff1b7d3da
+  c1< OK PUT r1 data.bin
+  c1< EVENT r1 3 FILE dave data.bin 7
+c1> PUT r1 ffffffffffffffffffffffffffffffff 43 |hex=358f60fb73b0e95293efbb778eb688eeafc066ddd41508edacf1d728edfb0e007a19c990cb8e2ce77d51e4
+  c1< OK PUT r1 ffffffffffffffffffffffffffffffff
+  c1< EVENT r1 4 FILE dave ffffffffffffffffffffffffffffffff 43
+c1> JOIN lobby
+  c1< OK JOIN lobby 0
+  c1< EVENT lobby 1 JOIN dave
+c1 close
+  ~any-order
+c2 connect
+c2> NICK alice
+  c2< OK NICK
+c2> SAY R_2 vjRVu KVIqptG[ii !fM( BGn=g[W% f [ tGp5
+  c2< ERR SAY not_member
+c2> GET r1 ffffffffffffffffffffffffffffffff
+  c2< ERR GET not_member
+c2> NICK Grace_1
+  c2< ERR NICK already_registered
+c2> SAY games _
+  c2< ERR SAY not_member
+c2> JOIN music
+  c2< OK JOIN music 0
+  c2< EVENT music 1 JOIN alice
+c2> PUT music b.tar.gz 19 |hex=cab431c4194db8004d7f3bff4466b660af0984
+  c2< OK PUT music b.tar.gz
+  c2< EVENT music 2 FILE alice b.tar.gz 19
+c2> SAY music O=<G*s?E)7 =e MT_$R;GGT 3{}b,:[B4 Oj%>NPVZb\ e_,ak;{ B02=8
+  c2< OK SAY music 3
+  c2< EVENT music 3 MSG alice O=<G*s?E)7 =e MT_$R;GGT 3{}b,:[B4 Oj%>NPVZb\ e_,ak;{ B02=8
+c2> SAY music %=!~J&v`m* 2T1` $ GxcP] RZ $\t<'U"zK <
+  c2< OK SAY music 4
+  c2< EVENT music 4 MSG alice %=!~J&v`m* 2T1` $ GxcP] RZ $\t<'U"zK <
+c2> TELL xxxxxxxxxxxxxxxx 7j7e $RNxG#0n Pdy agV@d_MK rUmD?FcW
+  c2< ERR TELL no_such_user
+c2> SAY R_2 @yFS+K;[K #>G&g IDi;x T]!g ho+AbT3g Ww86"HL
+  c2< ERR SAY not_member
+c2> TELL alice 6bX(WI&.[l =$g!7> S" 6JqFS
+  c2< OK TELL
+  c2< PRIV alice 6bX(WI&.[l =$g!7> S" 6JqFS
+c2> GET general bad/x
+  c2< ERR GET invalid
+c2> QUIT
+  ~any-order
+  c2< OK QUIT
+  c2<< EOF
+c3 connect
+c3> NICK dave
+  c3< OK NICK
+c3> JOIN lobby
+  c3< OK JOIN lobby 0
+  c3< EVENT lobby 3 JOIN dave
+c3> TELL carol  %Gc$ISAhX* % ='@WU!,} l*q &*wgX4
+  c3< ERR TELL no_such_user
+c3> SAY lobby lS%p4v;@- $
+  c3< OK SAY lobby 4
+  c3< EVENT lobby 4 MSG dave lS%p4v;@- $
+c3> !raw 20000
+  ~any-order
+  c3<< EOF
+c4 connect
+c4> NICK alice
+  c4< OK NICK
+c5 connect
+c5> JOIN r1
+  c5< ERR JOIN not_registered
+c5> NICK alice
+  c5< ERR NICK taken
+c5> JOIN R_2
+  c5< ERR JOIN not_registered
+c5> NICK frank
+  c5< OK NICK
+c5> TELL alice 59+>Wo_ F:=] D( >XSl 6esP67'I
+  c4< PRIV frank 59+>Wo_ F:=] D( >XSl 6esP67'I
+  c5< OK TELL
+c5> PUT general b.tar.gz 40 |hex=e3479d7b263d69360db3fcfc126479e707ddf73c0e5d01d14f014251bc5f6dabe8a9ccdb5ddd9fb1
+  c5< ERR PUT not_member
+c4> JOIN R_2
+  c4< OK JOIN R_2 0
+  c4< EVENT R_2 3 JOIN alice
+c4> JOIN music
+  c4< OK JOIN music 0
+  c4< EVENT music 6 JOIN alice
+c4> SAY music GQib%~  rb  Emx'2NqE  @0[  QPyg  4hYd?  M#sz=$\tz
+  c4< OK SAY music 7
+  c4< EVENT music 7 MSG alice GQib%~  rb  Emx'2NqE  @0[  QPyg  4hYd?  M#sz=$\tz
+c4> SAY R_2 r- 81o zTf c /V~8b?N] <rjo [aG.]3,hv_
+  c4< OK SAY R_2 4
+  c4< EVENT R_2 4 MSG alice r- 81o zTf c /V~8b?N] <rjo [aG.]3,hv_
+c5> PUT r1 ffffffffffffffffffffffffffffffff 48 |hex=d85c4a49d1b97cd79c2a173b52f38e3882fdd8c7ae985f71ccbc91223cfd57a659ad4b63da38e1f904071ae7f0ce9bfe
+  c5< ERR PUT not_member
+c4> PUT music b.tar.gz 1667 |rand=3100002:1667
+  c4< ERR PUT exists
+c4> JOIN zzzzzzzzzzzzzzzz
+  c4< OK JOIN zzzzzzzzzzzzzzzz 0
+  c4< EVENT zzzzzzzzzzzzzzzz 3 JOIN alice
+c5> GET general .hidden
+  c5< ERR GET invalid
+c4> SAY R_2 z\ ho% ZLOEYBa?z s"s~>3k2E bUG7~WtQH >S$a&fI 4x"/l 2Wy~
+  c4< OK SAY R_2 5
+  c4< EVENT R_2 5 MSG alice z\ ho% ZLOEYBa?z s"s~>3k2E bUG7~WtQH >S$a&fI 4x"/l 2Wy~
+c5> SAY R_2 _")d]ps ]`JB>)yL }LO1.! A=R IW oh"Mtz;9
+  c5< ERR SAY not_member
+c5> PUT general ffffffffffffffffffffffffffffffff 5 |hex=92c9ec92d4
+  c5< ERR PUT not_member
+c4> JOIN games
+  c4< OK JOIN games 0
+  c4< EVENT games 5 JOIN alice
+c4> TELL alice i.f`
+  c4< OK TELL
+  c4< PRIV alice i.f`
+c4> GET zzzzzzzzzzzzzzzz a
+  c4< ERR GET no_such_file
+c4> SAY zzzzzzzzzzzzzzzz 7Z4@FGS? Dv6CjN [7O$ H#\ $`hO5 E'l*66}b$
+  c4< OK SAY zzzzzzzzzzzzzzzz 4
+  c4< EVENT zzzzzzzzzzzzzzzz 4 MSG alice 7Z4@FGS? Dv6CjN [7O$ H#\ $`hO5 E'l*66}b$
+c4> JOIN zzzzzzzzzzzzzzzz
+  c4< ERR JOIN already_member
+c4> LEAVE games
+  c4< OK LEAVE games
+  c4< EVENT games 6 LEAVE alice
+c5> SAY zzzzzzzzzzzzzzzz N* b :M & q_l LIX*+XH" C[i1H/qU
+  c5< ERR SAY not_member
+c4> 
+  c4< ERR ? unknown
+c4> GET zzzzzzzzzzzzzzzz a
+  c4< ERR GET no_such_file
+c6 connect
+c6> NICK carol
+  c6< OK NICK
+c5> SAY lobby 1RTA?2$* SlL/l= ?E( \A= 7>V5n@}jr Is uB m0_FcaiS
+  c5< ERR SAY not_member
+c4> TELL carol Ed~:C fI.@& @YFiGt : ]M*[oR $,Y1;YlMcT $G} ko~CT&>i>
+  c4< OK TELL
+  c6< PRIV alice Ed~:C fI.@& @YFiGt : ]M*[oR $,Y1;YlMcT $G} ko~CT&>i>
+c5> LEAVE music
+  c5< ERR LEAVE not_member
+c6> JOIN r1
+  c6< OK JOIN r1 0
+  c6< EVENT r1 6 JOIN carol
+c5> SAY lobby ]IHyh wi; > ,$~qa&k YE&Sp@ 9
+  c5< ERR SAY not_member
+c5> SAY zzzzzzzzzzzzzzzz iR75koP':D  zi%Y@/C  gpB<._%  8'qlrn!qr  mzev  d:YLF(.P  ]Yg?
+  c5< ERR SAY not_member
+c6> LEAVE r1
+  c6< OK LEAVE r1
+  c6< EVENT r1 7 LEAVE carol
+!kill 0
+  ~any-order
+  c4< RESET R_2
+  c4< RESET zzzzzzzzzzzzzzzz
+  c4< RESET music
+c5> JOIN r1
+  c5< OK JOIN r1 0
+  c5< EVENT r1 1 JOIN frank
+c6> NICK alice
+  c6< ERR NICK already_registered
+c5> GET r1 bad/x
+  c5< ERR GET invalid
+c7 connect
+c6 close
+  ~any-order
+c5> PUT r1 README 21 |hex=8952799ed59b99e1d455a5b4ec7de834518ef988fc
+  c5< OK PUT r1 README
+  c5< EVENT r1 2 FILE frank README 21
+c4> SAY general `K fS E 9fwVkhdQb 0_1.mFZ3$a
+  c4< ERR SAY not_member
+c7> PUT lobby a 16 |hex=b82141834548545d732ba00f4525bf5b
+  c7< ERR PUT not_registered
+c4> SAY lobby &YzP 4&NQSxQ_}\ :Y$z)K\qa tNw/ )O #9v ^r2c
+  c4< ERR SAY not_member
+c4> TELL frank G H=p5$ ^2R 6^0) &O 3vc?o+
+  c4< OK TELL
+  c5< PRIV alice G H=p5$ ^2R 6^0) &O 3vc?o+
+c5> GET r1 bad/x
+  c5< ERR GET invalid
+c4> JOIN zzzzzzzzzzzzzzzz
+  c4< OK JOIN zzzzzzzzzzzzzzzz 0
+  c4< EVENT zzzzzzzzzzzzzzzz 1 JOIN alice
+c7> NICK frank
+  c7< ERR NICK taken
+c7> LEAVE r1
+  c7< ERR LEAVE not_registered
+c5> JOIN r1
+  c5< ERR JOIN already_member
+c5> JOIN r1
+  c5< ERR JOIN already_member
+c5> JOIN R_2
+  c5< OK JOIN R_2 0
+  c5< EVENT R_2 1 JOIN frank
+c7> NICK
+  c7< ERR NICK invalid
+c7> NICK dave
+  c7< OK NICK
+c7> TELL frank /6 iVH`)$\P 3 8KAL ]G[Bae{ Xc2#g>
+  c5< PRIV dave /6 iVH`)$\P 3 8KAL ]G[Bae{ Xc2#g>
+  c7< OK TELL
+c4> JOIN zzzzzzzzzzzzzzzz
+  c4< ERR JOIN already_member
+c5> SAY lobby h K9U
+  c5< ERR SAY not_member
+c7> GET r1 notes.txt
+  c7< ERR GET not_member
+c7> SAY
+  c7< ERR SAY invalid
+c7> JOINX general
+  c7< ERR ? unknown
+c8 connect
+c4> PUT zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff 3646 |rand=3100003:3646
+  c4< OK PUT zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff
+  c4< EVENT zzzzzzzzzzzzzzzz 2 FILE alice ffffffffffffffffffffffffffffffff 3646
+c7> JOIN general
+  c7< OK JOIN general 0
+  c7< EVENT general 1 JOIN dave
+c5> JOIN general
+  c5< OK JOIN general 0
+  c5< EVENT general 2 JOIN frank
+  c7< EVENT general 2 JOIN frank
+c5> SAY R_2 <5~"J$ jyn]8F# ^nmz &XlKjZxP, I%Oz4VFs %Ch ZZ;) ",?
+  c5< OK SAY R_2 2
+  c5< EVENT R_2 2 MSG frank <5~"J$ jyn]8F# ^nmz &XlKjZxP, I%Oz4VFs %Ch ZZ;) ",?
+c5> TELL dave oJdB} C;aknx!l M9Tg&
+  c5< OK TELL
+  c7< PRIV frank oJdB} C;aknx!l M9Tg&
+c5> GET R_2 bad/x
+  c5< ERR GET invalid
+c5> JOIN R_2
+  c5< ERR JOIN already_member
+c5> SAY R_2 V; >SqJQ \ 6a!r&iS:mP
+  c5< OK SAY R_2 3
+  c5< EVENT R_2 3 MSG frank V; >SqJQ \ 6a!r&iS:mP
+c5> GET games notes.txt
+  c5< ERR GET not_member
+c8> NICK xxxxxxxxxxxxxxxx
+  c8< OK NICK
+c7> GET general b.tar.gz
+  c7< ERR GET no_such_file
+c7> JOIN lobby
+  c7< OK JOIN lobby 0
+  c7< EVENT lobby 1 JOIN dave
+c4> GET zzzzzzzzzzzzzzzz a
+  c4< ERR GET no_such_file
+c4> SAY R_2 fL8VK=gezO
+  c4< ERR SAY not_member
+c8> SAY zzzzzzzzzzzzzzzz DO@
+  c8< ERR SAY not_member
+c5> GET r1 data.bin
+  c5< ERR GET no_such_file
+c8> SAY general uHKtm; T028nIHx
+  c8< ERR SAY not_member
+c5 close
+  ~any-order
+  c7< EVENT general 3 LEAVE frank
+c7> GET games ffffffffffffffffffffffffffffffff
+  c7< ERR GET not_member
+c7> SAY lobby X<6}I:V
+  c7< OK SAY lobby 2
+  c7< EVENT lobby 2 MSG dave X<6}I:V
+c8> TELL dave \y\O-` l-3I3L^ xh0/ 0 NYl(>9/ 8<n@8ct \W B`z,`
+  c7< PRIV xxxxxxxxxxxxxxxx \y\O-` l-3I3L^ xh0/ 0 NYl(>9/ 8<n@8ct \W B`z,`
+  c8< OK TELL
+c8> SAY R_2
+  c8< ERR SAY invalid
+c7> JOIN lobby
+  c7< ERR JOIN already_member
+c8> LEAVE zzzzzzzzzzzzzzzz
+  c8< ERR LEAVE not_member
+c4> SAY r1 xH<ucy Af)
+  c4< ERR SAY not_member
+c4> LEAVE
+  c4< ERR LEAVE invalid
+c4> LEAVE zzzzzzzzzzzzzzzz
+  c4< OK LEAVE zzzzzzzzzzzzzzzz
+  c4< EVENT zzzzzzzzzzzzzzzz 3 LEAVE alice
+c9 connect
+c8> LEAVE games
+  c8< ERR LEAVE not_member
+c9> NICK frank
+  c9< OK NICK
+c9> PUT zzzzzzzzzzzzzzzz b.tar.gz 285 |rand=3100004:285
+  c9< ERR PUT not_member
+c4> GET games .hidden
+  c4< ERR GET invalid
+c10 connect
+c8> JOIN lobby
+  c7< EVENT lobby 3 JOIN xxxxxxxxxxxxxxxx
+  c8< OK JOIN lobby 0
+  c8< EVENT lobby 3 JOIN xxxxxxxxxxxxxxxx
+c9> SAY R_2 svE=nvSB $7?JP $k?l'3S@] TxV3yl(A Ty-M ?`\`0, f$
+  c9< ERR SAY not_member
+c7> PUT lobby notes.txt 39 |hex=e97472a5cff301c9b7657df24c2b5f2466384302e831b01e4f299782ef1f40f068bcf2a6fde3f6
+  c7< OK PUT lobby notes.txt
+  c7< EVENT lobby 4 FILE dave notes.txt 39
+  c8< EVENT lobby 4 FILE dave notes.txt 39
+c8> SAY lobby p;U}w%,+ OQj`f WFud) @$
+  c7< EVENT lobby 5 MSG xxxxxxxxxxxxxxxx p;U}w%,+ OQj`f WFud) @$
+  c8< OK SAY lobby 5
+  c8< EVENT lobby 5 MSG xxxxxxxxxxxxxxxx p;U}w%,+ OQj`f WFud) @$
+c9> SAY general h,[  b`D)Z'nvD  y5w)hvK1
+  c9< ERR SAY not_member
+c7> GET games bad/x
+  c7< ERR GET invalid
+c7> TELL a-b ZMmBO= #} S)~k.OX tM<"p'HW6J _O.:[ J
+  c7< ERR TELL invalid
+c7> PUT R_2 .hidden 5 |hex=1b7802944d
+  c7< ERR PUT invalid
+c7> SAY lobby a4f}h?aX 4XaNxH'3ch y`~g P
+  c7< OK SAY lobby 6
+  c7< EVENT lobby 6 MSG dave a4f}h?aX 4XaNxH'3ch y`~g P
+  c8< EVENT lobby 6 MSG dave a4f}h?aX 4XaNxH'3ch y`~g P
+c9> LEAVE r1
+  c9< ERR LEAVE not_member
+c4> GET music bad/x
+  c4< ERR GET invalid
+c10> NICK frank
+  c10< ERR NICK taken
+c4> GET lobby notes.txt
+  c4< ERR GET not_member
+c7> TELL frank N8]]u!BMD2 aW`H v_:1WCW F&_u[/t.B9
+  c7< OK TELL
+  c9< PRIV dave N8]]u!BMD2 aW`H v_:1WCW F&_u[/t.B9
+c10> GET general a
+  c10< ERR GET not_registered
+c9> LEAVE R_2
+  c9< ERR LEAVE not_member
+c11 connect
+c4> TELL alice }znG0w [#-Q "b]~ 6? 2YneWF#-p ?1Vc7G
+  c4< OK TELL
+  c4< PRIV alice }znG0w [#-Q "b]~ 6? 2YneWF#-p ?1Vc7G
+c4> LEAVE games
+  c4< ERR LEAVE not_member
+c4> GET lobby notes.txt
+  c4< ERR GET not_member
+c8> SAY lobby dk hi[';MDh .jT'c;W9tz j3%h9;O %#>IC) @
+  c7< EVENT lobby 7 MSG xxxxxxxxxxxxxxxx dk hi[';MDh .jT'c;W9tz j3%h9;O %#>IC) @
+  c8< OK SAY lobby 7
+  c8< EVENT lobby 7 MSG xxxxxxxxxxxxxxxx dk hi[';MDh .jT'c;W9tz j3%h9;O %#>IC) @
+c8> JOIN 
+  c8< ERR JOIN invalid
+c8> GET lobby notes.txt
+  c8< DATA lobby notes.txt size=39 md5=973a6f054cbf11af47b9990fda2ff891
+  c8< OK GET lobby notes.txt
+c9> SAY music S 9% !Qz51 ~<+ 4
+  c9< ERR SAY not_member
+c9> PUT games ffffffffffffffffffffffffffffffff 136162 |rand=3100005:136162
+  c9< ERR PUT not_member
+c7> JOIN general
+  c7< ERR JOIN already_member
+c11> NICK
+  c11< ERR NICK invalid
+c9> SAY general kB_\>:W]t :*0.q} ^ . @y (HR^3FJ 5k UJ-a}&t1
+  c9< ERR SAY not_member
+c11> NICK eve
+  c11< OK NICK
+c8> GET lobby x-y_z
+  c8< ERR GET no_such_file
+c4> LEAVE r1
+  c4< ERR LEAVE not_member
+c9> GET lobby notes.txt
+  c9< ERR GET not_member
+c8> SAY lobby v  nD=/78ff7,  f@UNs  6PP>/81=  >OaKbRF?Z6  8  %{\=DoP  \g`w_
+  c7< EVENT lobby 8 MSG xxxxxxxxxxxxxxxx v  nD=/78ff7,  f@UNs  6PP>/81=  >OaKbRF?Z6  8  %{\=DoP  \g`w_
+  c8< OK SAY lobby 8
+  c8< EVENT lobby 8 MSG xxxxxxxxxxxxxxxx v  nD=/78ff7,  f@UNs  6PP>/81=  >OaKbRF?Z6  8  %{\=DoP  \g`w_
+!kill 0
+  ~any-order
+  c7< RESET general
+  c7< RESET lobby
+  c8< RESET lobby
+c4> NICK xxxxxxxxxxxxxxxxx
+  c4< ERR NICK invalid
+c9> SAY general ["ljFRO_q )C73K2f\D bG)? j@D8O_ X% lZyE"
+  c9< ERR SAY not_member
+c11> SAY zzzzzzzzzzzzzzzz hUOy AL7y:H}\, .uSr vbdP'@xb 9i7fM/ _~y%L'9
+  c11< ERR SAY not_member
+c8> SAY general q"#> \"
+  c8< ERR SAY not_member
+c7> PUT general ffffffffffffffffffffffffffffffff 4 |hex=3189fcb4
+  c7< ERR PUT not_member
+c9> PUT R_2 x-y_z 0
+  c9< ERR PUT not_member
+c4 close
+  ~any-order
+c8> TELL dave !<SEF83q ovt#u +R\W??}+ 8pJPS9
+  c7< PRIV xxxxxxxxxxxxxxxx !<SEF83q ovt#u +R\W??}+ 8pJPS9
+  c8< OK TELL
+!kill 0
+  ~any-order
+c10> LEAVE r1
+  c10< ERR LEAVE not_registered
+c11> SAY music ^#f3>9G0 U[B NF_D _ -i^TBXO-i XU1MR}Wcf 7TAdH\5K#
+  c11< ERR SAY not_member
+c10> NICK eve
+  c10< ERR NICK taken
+c9> TELL dave `evvO$>=:B k}s#5C%n{Z t^V8<04c 4~q #Y4wu
+  c7< PRIV frank `evvO$>=:B k}s#5C%n{Z t^V8<04c 4~q #Y4wu
+  c9< OK TELL
+c7> NICK eve
+  c7< ERR NICK already_registered
+c11> LEAVE
+  c11< ERR LEAVE invalid
+c12 connect
+c9> SAY lobby    0_xS>'m 'D\l}r ~#4b3iv~
+  c9< ERR SAY not_member
+c7> LEAVE general
+  c7< ERR LEAVE not_member
+c7> SAY zzzzzzzzzzzzzzzz 7 ^~I V
+  c7< ERR SAY not_member
+c9> LEAVE r1
+  c9< ERR LEAVE not_member
+c11> SAY r1 1&"'&(7 +?`rru( !N&,Qec R omyu_G~n
+  c11< ERR SAY not_member
+c8> SAY general dQfY t_
+  c8< ERR SAY not_member
+c7> SAY zzzzzzzzzzzzzzzz Zz
+  c7< ERR SAY not_member
+c8> SAY general lhnq*R])
+  c8< ERR SAY not_member
+c9> SAY R_2 b\If f`\;V45HE ?sV/lEkKoU
+  c9< ERR SAY not_member
+c10> JOINX general
+  c10< ERR ? unknown
+c11> TELL frank  Q^RRqN iLz9H : K:F\u `hR~sa36f# V>O? * 8r^FK
+  c9< PRIV eve  Q^RRqN iLz9H : K:F\u `hR~sa36f# V>O? * 8r^FK
+  c11< OK TELL
+c10> NICK
+  c10< ERR NICK invalid
+c9> LEAVE games
+  c9< ERR LEAVE not_member
+c12> NICK bob
+  c12< OK NICK
+c7> PUT general ffffffffffffffffffffffffffffffff 30 |hex=caf1f13561115a47f8125ed47ce2ccade46172288d1d5acae09a3a0ff27e
+  c7< ERR PUT not_member
+c9> PUT music README 00114979 |rand=3100006:114979
+  c9< ERR PUT not_member
+c8> JOIN games
+  c8< OK JOIN games 0
+  c8< EVENT games 1 JOIN xxxxxxxxxxxxxxxx
+c10> NICK frank
+  c10< ERR NICK taken
+c8> SAY games {NI,!G  >Sb*i  %dhN/md{  :pv  k[1Hy$  yT3{l_  S)T
+  c8< OK SAY games 2
+  c8< EVENT games 2 MSG xxxxxxxxxxxxxxxx {NI,!G  >Sb*i  %dhN/md{  :pv  k[1Hy$  yT3{l_  S)T
+c10> NICK bob
+  c10< ERR NICK taken
+c12> TELL bob :N8 Q(P3X^I~ NG&Qy#/dB! lRu-:K: 9${{<:8J*# f V
+  c12< OK TELL
+  c12< PRIV bob :N8 Q(P3X^I~ NG&Qy#/dB! lRu-:K: 9${{<:8J*# f V
+c11> SAY r1
+  c11< ERR SAY invalid
+c8> SAY zzzzzzzzzzzzzzzz uJYQ~ .Kr`]Pn v"1Yc]$ ,F^Jg}a bE,;>O=U8 #~x6
+  c8< ERR SAY not_member
+c8> JOIN general
+  c8< OK JOIN general 0
+  c8< EVENT general 1 JOIN xxxxxxxxxxxxxxxx
+c12> GET zzzzzzzzzzzzzzzz b.tar.gz
+  c12< ERR GET not_member
+c9> NICK eve
+  c9< ERR NICK already_registered
+c12> SAY r1 '[LZhg _i
+  c12< ERR SAY not_member
+c9> TELL dave 9'pR6j"r
+  c7< PRIV frank 9'pR6j"r
+  c9< OK TELL
+c12> LEAVE music
+  c12< ERR LEAVE not_member
+c12> JOIN zzzzzzzzzzzzzzzz
+  c12< OK JOIN zzzzzzzzzzzzzzzz 0
+  c12< EVENT zzzzzzzzzzzzzzzz 1 JOIN bob
+c11> NICK xxxxxxxxxxxxxxxx
+  c11< ERR NICK already_registered
+c7> LEAVE music
+  c7< ERR LEAVE not_member
+c11>  NICK a
+  c11< ERR ? unknown
+c8> SAY general ar$dEN\O>
+  c8< OK SAY general 2
+  c8< EVENT general 2 MSG xxxxxxxxxxxxxxxx ar$dEN\O>
+c11> PUT R_2 f 1e3
+  ~any-order
+  c11<< EOF
+c10> NICK Grace_1
+  c10< OK NICK
+c10> JOIN r1
+  c10< OK JOIN r1 0
+  c10< EVENT r1 1 JOIN Grace_1
+c7> SAY lobby [t &~FF*$G^
+  c7< ERR SAY not_member
+c9> JOIN zzzzzzzzzzzzzzzz
+  c9< OK JOIN zzzzzzzzzzzzzzzz 0
+  c9< EVENT zzzzzzzzzzzzzzzz 2 JOIN frank
+  c12< EVENT zzzzzzzzzzzzzzzz 2 JOIN frank
+c7> JOIN lobby
+  c7< OK JOIN lobby 0
+  c7< EVENT lobby 1 JOIN dave
+c12> SAY zzzzzzzzzzzzzzzz =',):
+  c9< EVENT zzzzzzzzzzzzzzzz 3 MSG bob =',):
+  c12< OK SAY zzzzzzzzzzzzzzzz 3
+  c12< EVENT zzzzzzzzzzzzzzzz 3 MSG bob =',):
+c7> JOIN r1
+  c7< OK JOIN r1 0
+  c7< EVENT r1 2 JOIN dave
+  c10< EVENT r1 2 JOIN dave
+c7> SAY zzzzzzzzzzzzzzzz IxC8i}a : {l&kP&7sOA =n'aXz&]U ] >>HD s OM!F4_:Y8
+  c7< ERR SAY not_member
+c8> GET general b.tar.gz
+  c8< ERR GET no_such_file
+c12> PUT music data.bin 177585 |rand=3100007:177585
+  c12< ERR PUT not_member
+c8> JOIN zzzzzzzzzzzzzzzz
+  c8< OK JOIN zzzzzzzzzzzzzzzz 0
+  c8< EVENT zzzzzzzzzzzzzzzz 4 JOIN xxxxxxxxxxxxxxxx
+  c9< EVENT zzzzzzzzzzzzzzzz 4 JOIN xxxxxxxxxxxxxxxx
+  c12< EVENT zzzzzzzzzzzzzzzz 4 JOIN xxxxxxxxxxxxxxxx
+c12> PUT zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff 2987 |rand=3100008:2987
+  c8< EVENT zzzzzzzzzzzzzzzz 5 FILE bob ffffffffffffffffffffffffffffffff 2987
+  c9< EVENT zzzzzzzzzzzzzzzz 5 FILE bob ffffffffffffffffffffffffffffffff 2987
+  c12< OK PUT zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff
+  c12< EVENT zzzzzzzzzzzzzzzz 5 FILE bob ffffffffffffffffffffffffffffffff 2987
+c7> SAY r1  {q NGU<1*`r
+  c7< OK SAY r1 3
+  c7< EVENT r1 3 MSG dave  {q NGU<1*`r
+  c10< EVENT r1 3 MSG dave  {q NGU<1*`r
+c8> JOIN lobby
+  c7< EVENT lobby 2 JOIN xxxxxxxxxxxxxxxx
+  c8< OK JOIN lobby 0
+  c8< EVENT lobby 2 JOIN xxxxxxxxxxxxxxxx
+c7> JOIN lobby
+  c7< ERR JOIN already_member
+c7> SAY lobby #M] f UIH[JD8> U6"0hJ# C9< 7O AEK_S@ VeD>K+O%s*
+  c7< OK SAY lobby 3
+  c7< EVENT lobby 3 MSG dave #M] f UIH[JD8> U6"0hJ# C9< 7O AEK_S@ VeD>K+O%s*
+  c8< EVENT lobby 3 MSG dave #M] f UIH[JD8> U6"0hJ# C9< 7O AEK_S@ VeD>K+O%s*
+c12> JOIN R_2
+  c12< OK JOIN R_2 0
+  c12< EVENT R_2 1 JOIN bob
+c7> JOIN lobby
+  c7< ERR JOIN already_member
+c9> JOIN zzzzzzzzzzzzzzzz
+  c9< ERR JOIN already_member
+c13 connect
+c12> QUIT
+  ~any-order
+  c8< EVENT zzzzzzzzzzzzzzzz 6 LEAVE bob
+  c9< EVENT zzzzzzzzzzzzzzzz 6 LEAVE bob
+  c12< OK QUIT
+  c12<< EOF
+c9> PUT zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff 90740 |rand=3100009:90740
+  c9< ERR PUT exists
+c9> GET zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff
+  c9< DATA zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff size=2987 md5=630b0d9b50ab2b39fe5abab9c7c9ec70
+  c9< OK GET zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff
+c14 connect
+c10> TELL frank BTnRz? "MswCth 'bV&WL uSAi;G")$
+  c9< PRIV Grace_1 BTnRz? "MswCth 'bV&WL uSAi;G")$
+  c10< OK TELL
+c9> JOIN general
+  c8< EVENT general 3 JOIN frank
+  c9< OK JOIN general 0
+  c9< EVENT general 3 JOIN frank
+c10> Quit
+  c10< ERR ? unknown
+c7> QUIT
+  ~any-order
+  c7< OK QUIT
+  c7<< EOF
+  c8< EVENT lobby 4 LEAVE dave
+  c10< EVENT r1 4 LEAVE dave
+c8> GET games b.tar.gz
+  c8< ERR GET no_such_file
+c13> NICK dave
+  c13< OK NICK
+c13> SAY lobby 94" qt Mez8(5hL +s pR(L5
+  c13< ERR SAY not_member
+c9> SAY r1 (81R)Xy6 #c
+  c9< ERR SAY not_member
+c9> LEAVE general
+  c8< EVENT general 4 LEAVE frank
+  c9< OK LEAVE general
+  c9< EVENT general 4 LEAVE frank
+c9> SAY R_2 LQ!NY %z$G4 ^H:]" M7;5!@D o*t\I61W@
+  c9< ERR SAY not_member
+c8> SAY music i&_IP MsOf>J5q 31{_T0v# wsw@ h Vv>\I 6 9.Lm/yV<bL
+  c8< ERR SAY not_member
+c10> SAY r1  rc~sX..A( RHdDB[d&P7 nbiSS w<,&r]WJ \C) K99B1>$@ q!E7*0* PotR
+  c10< OK SAY r1 5
+  c10< EVENT r1 5 MSG Grace_1  rc~sX..A( RHdDB[d&P7 nbiSS w<,&r]WJ \C) K99B1>$@ q!E7*0* PotR
+c8> SAY R_2
+  c8< ERR SAY invalid
+c8> SAY general mzj)5/" >^`h gZSXP'9c
+  c8< OK SAY general 5
+  c8< EVENT general 5 MSG xxxxxxxxxxxxxxxx mzj)5/" >^`h gZSXP'9c
+c8> TELL frank nH{^\iyjb 5 `7%C&fF nnO ?r ?8YGTO?4M yq1Ka,l}
+  c8< OK TELL
+  c9< PRIV xxxxxxxxxxxxxxxx nH{^\iyjb 5 `7%C&fF nnO ?r ?8YGTO?4M yq1Ka,l}
+c13> SAY lobby I22lcwt 5}0%9 @e6V99A'd ( x NLmh!d?@^Z
+  c13< ERR SAY not_member
+c9> SAY zzzzzzzzzzzzzzzz y&on"~>An)  9jMJ  HjP~To<T  9}dbyhA'<  rg9jHa  J.e;W;  \!I1
+  c8< EVENT zzzzzzzzzzzzzzzz 7 MSG frank y&on"~>An)  9jMJ  HjP~To<T  9}dbyhA'<  rg9jHa  J.e;W;  \!I1
+  c9< OK SAY zzzzzzzzzzzzzzzz 7
+  c9< EVENT zzzzzzzzzzzzzzzz 7 MSG frank y&on"~>An)  9jMJ  HjP~To<T  9}dbyhA'<  rg9jHa  J.e;W;  \!I1
+c13> SAY music uHH!jr %,6+T;) bH/s-{fEpZ a?Xw #:uw.Bf]E0 ?S%UPSw[q
+  c13< ERR SAY not_member
+c9> SAY zzzzzzzzzzzzzzzz SS] LWI*\5CMol _hyo CO YC)I"r \)d 3Bk_B}x
+  c8< EVENT zzzzzzzzzzzzzzzz 8 MSG frank SS] LWI*\5CMol _hyo CO YC)I"r \)d 3Bk_B}x
+  c9< OK SAY zzzzzzzzzzzzzzzz 8
+  c9< EVENT zzzzzzzzzzzzzzzz 8 MSG frank SS] LWI*\5CMol _hyo CO YC)I"r \)d 3Bk_B}x
+c8> JOIN games
+  c8< ERR JOIN already_member
+c14> NICK alice
+  c14< OK NICK
+c8> SAY music  " ^sF0A`w fJf b@I{fUy< `Un'1 (^/y7R 3 Jd
+  c8< ERR SAY not_member
+c8> SAY lobby ""p5&B8jfo
+  c8< OK SAY lobby 5
+  c8< EVENT lobby 5 MSG xxxxxxxxxxxxxxxx ""p5&B8jfo
+c13> LEAVE music
+  c13< ERR LEAVE not_member
+c9 close
+  ~any-order
+  c8< EVENT zzzzzzzzzzzzzzzz 9 LEAVE frank
+c14> SAY R_2 ugQ 2t7g>4Q bR)U25M r?Isnw/'m vMg= b} 5q`2
+  c14< ERR SAY not_member
+c14> GET zzzzzzzzzzzzzzzz data.bin
+  c14< ERR GET not_member
+c15 connect
+c15> NICK carol
+  c15< OK NICK
+c14> GET general notes.txt
+  c14< ERR GET not_member
+c10> GET r1 README
+  c10< ERR GET no_such_file
+c13> GET zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff
+  c13< ERR GET not_member
+c15> PUT r1 a 39 |hex=5684f333db511a197c48992e7a72c4eb4b7dad82b8068348b1987b3ffb201f9a342a7bd648b3b0
+  c15< ERR PUT not_member
+c13 close
+  ~any-order
+c10> SAY r1 >1sO?F!* f`)Qm I vH>x97s I:MbV3o;8j & SFGh
+  c10< OK SAY r1 6
+  c10< EVENT r1 6 MSG Grace_1 >1sO?F!* f`)Qm I vH>x97s I:MbV3o;8j & SFGh
+c8> JOIN R_2
+  c8< OK JOIN R_2 0
+  c8< EVENT R_2 3 JOIN xxxxxxxxxxxxxxxx
+c16 connect
+c8> SAY general u}fi!5rz =wXV)b {@ yG.Q`?;s ] t,b~{.* 6w.' eV?Qgy>
+  c8< OK SAY general 6
+  c8< EVENT general 6 MSG xxxxxxxxxxxxxxxx u}fi!5rz =wXV)b {@ yG.Q`?;s ] t,b~{.* 6w.' eV?Qgy>
+c16> NICK alice
+  c16< ERR NICK taken
+c14> SAY general uv?X3,K <c(G;V!q fV~K lO
+  c14< ERR SAY not_member
+c8> GET general a
+  c8< ERR GET no_such_file
+c15> JOIN zzzzzzzzzzzzzzzz
+  c8< EVENT zzzzzzzzzzzzzzzz 10 JOIN carol
+  c15< OK JOIN zzzzzzzzzzzzzzzz 0
+  c15< EVENT zzzzzzzzzzzzzzzz 10 JOIN carol
+c15> JOIN R_2
+  c8< EVENT R_2 4 JOIN carol
+  c15< OK JOIN R_2 0
+  c15< EVENT R_2 4 JOIN carol
+c15> GET general .hidden
+  c15< ERR GET invalid
+c16> NICK frank
+  c16< OK NICK
+c14> TELL frank DV]=iKb 2f7wU0'}W QX zO^h3 ~y >HQ `zO.7`e,_D
+  c14< OK TELL
+  c16< PRIV alice DV]=iKb 2f7wU0'}W QX zO^h3 ~y >HQ `zO.7`e,_D
+c10> PUT bad! x-y_z 39 |hex=85f9756c1ed562a61f32cfaf4ce15df3f636cf57ad79125397d238f8d9fdab5ffd3a3c84525d42
+  c10< ERR PUT invalid
+c14> GET lobby a
+  c14< ERR GET not_member
+c16> PUT music b.tar.gz 31 |hex=3ffd7e2b0865598fd2c5f9684125c4ba80a08a0d57a4c0722c1e95983a41e2
+  c16< ERR PUT not_member
+c8> SAY general m  O2br;97V!  c,AobJA8nl  'A>75}  `W{PMmyu>  /1R  OWD\  4<*qyue>6m
+  c8< OK SAY general 7
+  c8< EVENT general 7 MSG xxxxxxxxxxxxxxxx m  O2br;97V!  c,AobJA8nl  'A>75}  `W{PMmyu>  /1R  OWD\  4<*qyue>6m
+c10> SAY r1   X\.S Qn"dQ> )BH4-S- @;lDB4Sk g dc\XF+W
+  c10< OK SAY r1 7
+  c10< EVENT r1 7 MSG Grace_1   X\.S Qn"dQ> )BH4-S- @;lDB4Sk g dc\XF+W
+c14> SAY lobby ? I! -
+  c14< ERR SAY not_member
+c10> PUT general README 24 |hex=dbbb00987be23a369ffec9c6a5607364c954cbb54f7652e8
+  c10< ERR PUT not_member
+c10> LEAVE r1
+  c10< OK LEAVE r1
+  c10< EVENT r1 8 LEAVE Grace_1
+c8> SAY lobby  y, $`n)#nJrZ A;K:=!X RZ%ZIDr iK9<]
+  c8< OK SAY lobby 6
+  c8< EVENT lobby 6 MSG xxxxxxxxxxxxxxxx  y, $`n)#nJrZ A;K:=!X RZ%ZIDr iK9<]
+c16> GET music bad/x
+  c16< ERR GET invalid
+c8> GET games data.bin
+  c8< ERR GET no_such_file
+c14> LEAVE R_2
+  c14< ERR LEAVE not_member
+c16> JOIN games
+  c8< EVENT games 3 JOIN frank
+  c16< OK JOIN games 0
+  c16< EVENT games 3 JOIN frank
+c15> PUT general a
+  c15< ERR PUT invalid
+c14> NICK two words
+  c14< ERR NICK invalid
+c8> SAY lobby fbhBYfX tc %I!ia= 3u L+??
+  c8< OK SAY lobby 7
+  c8< EVENT lobby 7 MSG xxxxxxxxxxxxxxxx fbhBYfX tc %I!ia= 3u L+??
+c15> SAY zzzzzzzzzzzzzzzz *.K<b1Re Gq. Di< '-K9=kUb$O 37FO B7!g15 \r=
+  c8< EVENT zzzzzzzzzzzzzzzz 11 MSG carol *.K<b1Re Gq. Di< '-K9=kUb$O 37FO B7!g15 \r=
+  c15< OK SAY zzzzzzzzzzzzzzzz 11
+  c15< EVENT zzzzzzzzzzzzzzzz 11 MSG carol *.K<b1Re Gq. Di< '-K9=kUb$O 37FO B7!g15 \r=
+c8> SAY general HVG`!co_Y C/AnXR qXFQG75M gr4{Kuh ujd
+  c8< OK SAY general 8
+  c8< EVENT general 8 MSG xxxxxxxxxxxxxxxx HVG`!co_Y C/AnXR qXFQG75M gr4{Kuh ujd
+c16> PUT bad! ffffffffffffffffffffffffffffffff 17 |hex=77779c1357a05a3ed253e9fb845c74ba06
+  c16< ERR PUT invalid
+c17 connect
+c16> SAY games S #DSo@pBFW1 8 <F? \gYW#5lb
+  c8< EVENT games 4 MSG frank S #DSo@pBFW1 8 <F? \gYW#5lb
+  c16< OK SAY games 4
+  c16< EVENT games 4 MSG frank S #DSo@pBFW1 8 <F? \gYW#5lb
+c10> say general hi
+  c10< ERR ? unknown
+c16> TELL Grace_1 A yjm){ V"6lMt T~b<0?4.W }/tw`sh]G! $&T>3~-JXO IeXs{s} kGesKot3)
+  c10< PRIV frank A yjm){ V"6lMt T~b<0?4.W }/tw`sh]G! $&T>3~-JXO IeXs{s} kGesKot3)
+  c16< OK TELL
+c17> NICK eve
+  c17< OK NICK
+c8> JOIN
+  c8< ERR JOIN invalid
+c16> GET general ffffffffffffffffffffffffffffffff
+  c16< ERR GET not_member
+c8> NICK xxxxxxxxxxxxxxxx
+  c8< ERR NICK already_registered
+c14> SAY general k^Dlm R9B J? C ~`@oyp> OK\7hlg.xb S_k)Pn,M: ^K}/`=s
+  c14< ERR SAY not_member
+c14> SAY  55+%1ju4 CZH0}'_G
+  c14< ERR SAY invalid
+c15> JOIN r1
+  c15< OK JOIN r1 0
+  c15< EVENT r1 9 JOIN carol
+c10> TELL frank  <]P c@K?t8j{k u AIs[n{
+  c10< OK TELL
+  c16< PRIV Grace_1  <]P c@K?t8j{k u AIs[n{
+c15> JOIN zzzzzzzzzzzzzzzz
+  c15< ERR JOIN already_member
+c16> SAY games #t@DmJ"MyO
+  c8< EVENT games 5 MSG frank #t@DmJ"MyO
+  c16< OK SAY games 5
+  c16< EVENT games 5 MSG frank #t@DmJ"MyO
+c17> LEAVE r1
+  c17< ERR LEAVE not_member
+c14> JOIN general
+  c8< EVENT general 9 JOIN alice
+  c14< OK JOIN general 0
+  c14< EVENT general 9 JOIN alice
+c10> JOIN zzzzzzzzzzzzzzzz
+  c8< EVENT zzzzzzzzzzzzzzzz 12 JOIN Grace_1
+  c10< OK JOIN zzzzzzzzzzzzzzzz 0
+  c10< EVENT zzzzzzzzzzzzzzzz 12 JOIN Grace_1
+  c15< EVENT zzzzzzzzzzzzzzzz 12 JOIN Grace_1
+c15> TELL bob sb{\ * G}9@ U4'WpzO \m VZpvm}2rw XH=#>e735
+  c15< ERR TELL no_such_user
+c16> LEAVE games
+  c8< EVENT games 6 LEAVE frank
+  c16< OK LEAVE games
+  c16< EVENT games 6 LEAVE frank
+c14> GET zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff
+  c14< ERR GET not_member
+c10> SAY zzzzzzzzzzzzzzzz _+Cp;aT8 Q,}a'0 ` g5usL*CE>h C,K]ss7
+  c8< EVENT zzzzzzzzzzzzzzzz 13 MSG Grace_1 _+Cp;aT8 Q,}a'0 ` g5usL*CE>h C,K]ss7
+  c10< OK SAY zzzzzzzzzzzzzzzz 13
+  c10< EVENT zzzzzzzzzzzzzzzz 13 MSG Grace_1 _+Cp;aT8 Q,}a'0 ` g5usL*CE>h C,K]ss7
+  c15< EVENT zzzzzzzzzzzzzzzz 13 MSG Grace_1 _+Cp;aT8 Q,}a'0 ` g5usL*CE>h C,K]ss7
+c10> SAY zzzzzzzzzzzzzzzz { pa5
+  c8< EVENT zzzzzzzzzzzzzzzz 14 MSG Grace_1 { pa5
+  c10< OK SAY zzzzzzzzzzzzzzzz 14
+  c10< EVENT zzzzzzzzzzzzzzzz 14 MSG Grace_1 { pa5
+  c15< EVENT zzzzzzzzzzzzzzzz 14 MSG Grace_1 { pa5
+c16> TELL Grace_1 #9J
+  c10< PRIV frank #9J
+  c16< OK TELL
+c16> !raw 16383
+  c16< ERR ? unknown
+c15> PUT r1 README 3203 |rand=3100011:3203
+  c15< OK PUT r1 README
+  c15< EVENT r1 10 FILE carol README 3203
+c10> Quit
+  c10< ERR ? unknown
+c14> SAY general U}zt^29 LI}<
+  c8< EVENT general 10 MSG alice U}zt^29 LI}<
+  c14< OK SAY general 10
+  c14< EVENT general 10 MSG alice U}zt^29 LI}<
+c10> SAY
+  c10< ERR SAY invalid
+c8> TELL alice E MKl& qY.lzifH
+  c8< OK TELL
+  c14< PRIV xxxxxxxxxxxxxxxx E MKl& qY.lzifH
+c14 close
+  ~any-order
+  c8< EVENT general 11 LEAVE alice
+c16> JOIN music
+  c16< OK JOIN music 0
+  c16< EVENT music 1 JOIN frank
+c18 connect
+c10> SAY games '4Z+)K $^FGZ8D=*2 ^djqkq)>PF
+  c10< ERR SAY not_member
+!kill 0
+  ~any-order
+  c8< RESET games
+  c8< RESET general
+  c8< RESET R_2
+  c8< RESET zzzzzzzzzzzzzzzz
+  c8< RESET lobby
+  c10< RESET zzzzzzzzzzzzzzzz
+  c15< RESET r1
+  c15< RESET R_2
+  c15< RESET zzzzzzzzzzzzzzzz
+  c16< RESET music
+c15> NICK a-b
+  c15< ERR NICK invalid
+c10> JOIN music
+  c10< OK JOIN music 0
+  c10< EVENT music 1 JOIN Grace_1
+c10> PUT bad! a 1688 |rand=3100012:1688
+  c10< ERR PUT invalid
+c8> JOIN lobby
+  c8< OK JOIN lobby 0
+  c8< EVENT lobby 1 JOIN xxxxxxxxxxxxxxxx
+c17> JOIN music
+  c10< EVENT music 2 JOIN eve
+  c17< OK JOIN music 0
+  c17< EVENT music 2 JOIN eve
+c17> PUT music .hidden 3814 |rand=3100013:3814
+  c17< ERR PUT invalid
+c16> SAY lobby ~GU\#lc}f U} }8?^zQx9bN ]$JjXsY D}B3z 0B#R3@58(W }Q
+  c16< ERR SAY not_member
+c8> SAY lobby `O?41Lo7RJ i
+  c8< OK SAY lobby 2
+  c8< EVENT lobby 2 MSG xxxxxxxxxxxxxxxx `O?41Lo7RJ i
+c8> NICK h
+  c8< ERR NICK already_registered
+c15> PUT R_2 a 48 |hex=fc4df91ef393bdeb89e1d6d7ffedb0c27958efc94910658b611e214a1c1219b26966cf6afd20856d5fa98af6a4c8ce35
+  c15< ERR PUT not_member
+c16> GET music x-y_z
+  c16< ERR GET not_member
+c16> GET lobby a
+  c16< ERR GET not_member
+c10> LEAVE music
+  c10< OK LEAVE music
+  c10< EVENT music 3 LEAVE Grace_1
+  c17< EVENT music 3 LEAVE Grace_1
+c18> NICK dave
+  c18< OK NICK
+c15> SAY r1 B<
+  c15< ERR SAY not_member
+c18> SAY bad! _6 fJJ1!t
+  c18< ERR SAY invalid
+c15> PUT R_2 notes.txt 22 |hex=925002dcb67b62291d5630ca6518db975f267847b2c5
+  c15< ERR PUT not_member
+c15> JOIN lobby
+  c8< EVENT lobby 3 JOIN carol
+  c15< OK JOIN lobby 0
+  c15< EVENT lobby 3 JOIN carol
+c16> SAY r1 >pon5A~Ry> !v6u1 K-T[> _;qvA OA WMlzIZ # ({MqOX5+(
+  c16< ERR SAY not_member
+c17> PUT general ffffffffffffffffffffffffffffffff 465 |rand=3100014:465
+  c17< ERR PUT not_member
+c15> TELL Grace_1 L!jF !fRAt[F6' oX&^5;-3 v5L!< %
+  c10< PRIV carol L!jF !fRAt[F6' oX&^5;-3 v5L!< %
+  c15< OK TELL
+c10> GET music bad/x
+  c10< ERR GET invalid
+c18> say general hi
+  c18< ERR ? unknown
+c17> PUT r1 x-y_z 16 |hex=4e49c1f4aad673a434715c5198fbc377
+  c17< ERR PUT not_member
+c17> nick alice
+  c17< ERR ? unknown
+c16> SAY r1 JUH/+]iU mmUi(zp h%B 7V rk5T:9U
+  c16< ERR SAY not_member
+c18> TELL xxxxxxxxxxxxxxxx Wx)P;Am5 9!3s@D N5(9OyIf Oh nh Yif9HISKk cV{'::' 47"
+  c8< PRIV dave Wx)P;Am5 9!3s@D N5(9OyIf Oh nh Yif9HISKk cV{'::' 47"
+  c18< OK TELL
+c15> GET lobby .hidden
+  c15< ERR GET invalid
+c18> SAY games ~r7EeecN 1OX&g"@ AlO-G4* l<UnT f:_CBo$0
+  c18< ERR SAY not_member
+c17> SAY music 4 .d
+  c17< OK SAY music 4
+  c17< EVENT music 4 MSG eve 4 .d
+c17> SAY games >awE\x
+  c17< ERR SAY not_member
+c18> SAY music G Mz+zdmh[Bx @>I>l"T KVGt B/
+  c18< ERR SAY not_member
+c18> LEAVE lobby
+  c18< ERR LEAVE not_member
+c18> SAY lobby    7:ng \ Zk s@_$R>g& ` 3J'v^nC
+  c18< ERR SAY not_member
+c18> PUT games data.bin 15 |hex=ddce20b616113d3263df8499319d22
+  c18< ERR PUT not_member
+c17> LEAVE
+  c17< ERR LEAVE invalid
+c16> JOIN music
+  c16< OK JOIN music 0
+  c16< EVENT music 5 JOIN frank
+  c17< EVENT music 5 JOIN frank
+c15> SAY lobby ;{-
+  c8< EVENT lobby 4 MSG carol ;{-
+  c15< OK SAY lobby 4
+  c15< EVENT lobby 4 MSG carol ;{-
+c15> TELL frank SG.^ hDE;;s{w}8
+  c15< OK TELL
+  c16< PRIV carol SG.^ hDE;;s{w}8
+c8> JOIN R_2
+  c8< OK JOIN R_2 0
+  c8< EVENT R_2 1 JOIN xxxxxxxxxxxxxxxx
+c15> JOIN R_2
+  c8< EVENT R_2 2 JOIN carol
+  c15< OK JOIN R_2 0
+  c15< EVENT R_2 2 JOIN carol
+c17> SAY
+  c17< ERR SAY invalid
+c8> SAY r1 tL>z6&H1 3USbq u f\D=%@&C
+  c8< ERR SAY not_member
+c8> NICK xxxxxxxxxxxxxxxxx
+  c8< ERR NICK invalid
+c15> PUT general notes.txt 28 |hex=60c086b4aaf106c98158b0e741ebaada03224158c682189707b0333d
+  c15< ERR PUT not_member
+c17> PUT music x-y_z 0044 |hex=53fb8582d576dd9c635821a1bab04b0d7b8158b2cedda73200ff33a534b6ae66c9196b106a3dc8d7f64c3995
+  c16< EVENT music 6 FILE eve x-y_z 44
+  c17< OK PUT music x-y_z
+  c17< EVENT music 6 FILE eve x-y_z 44
+c18> LEAVE games
+  c18< ERR LEAVE not_member
+c15> SAY lobby .y#kw 0aP8tiQ Y 43{*yC
+  c8< EVENT lobby 5 MSG carol .y#kw 0aP8tiQ Y 43{*yC
+  c15< OK SAY lobby 5
+  c15< EVENT lobby 5 MSG carol .y#kw 0aP8tiQ Y 43{*yC
+c18> JOIN zzzzzzzzzzzzzzzz
+  c18< OK JOIN zzzzzzzzzzzzzzzz 0
+  c18< EVENT zzzzzzzzzzzzzzzz 1 JOIN dave
+c18> TELL alice p{8Yv@I  &U  @y  52sQ0XCbKk  f  m  6kmEW/x:Q:  (aM%]B"4e
+  c18< ERR TELL no_such_user
+c17> TELL Grace_1 uk rh]9&.lgGk
+  c10< PRIV eve uk rh]9&.lgGk
+  c17< OK TELL
+c15> QUIT
+  ~any-order
+  c8< EVENT lobby 6 LEAVE carol
+  c8< EVENT R_2 3 LEAVE carol
+  c15< OK QUIT
+  c15<< EOF
+c18> LEAVE zzzzzzzzzzzzzzzz
+  c18< OK LEAVE zzzzzzzzzzzzzzzz
+  c18< EVENT zzzzzzzzzzzzzzzz 2 LEAVE dave
+c8> SAY r1   ABx\?dr7 4(0 <#tI1yS%s GQ3c] V>RG"_C0$ kKE#` eQBXWHinS
+  c8< ERR SAY not_member
+c16> SAY music 6eUF= $K6V;8:[W )P^%~
+  c16< OK SAY music 7
+  c16< EVENT music 7 MSG frank 6eUF= $K6V;8:[W )P^%~
+  c17< EVENT music 7 MSG frank 6eUF= $K6V;8:[W )P^%~
+c8 close
+  ~any-order
+c17> SAY music  F5B.v
+  c16< EVENT music 8 MSG eve  F5B.v
+  c17< OK SAY music 8
+  c17< EVENT music 8 MSG eve  F5B.v
+c10> LEAVE r1
+  c10< ERR LEAVE not_member
+c18> GET zzzzzzzzzzzzzzzz notes.txt
+  c18< ERR GET not_member
+c17> PUT music b.tar.gz 8 |hex=8a805f03e72e7e71
+  c16< EVENT music 9 FILE eve b.tar.gz 8
+  c17< OK PUT music b.tar.gz
+  c17< EVENT music 9 FILE eve b.tar.gz 8
+c10 close
+  ~any-order
+c17> JOIN music
+  c17< ERR JOIN already_member
+c18> QUIT now
+  c18< ERR QUIT invalid
+c17> GET music x-y_z
+  c17< DATA music x-y_z size=44 md5=0bef3b6fca3a4687002cdad7fe8604e6
+  c17< OK GET music x-y_z
+c18> JOIN r1
+  c18< OK JOIN r1 0
+  c18< EVENT r1 1 JOIN dave
+c16> PUT games data.bin 11 |hex=75c714ef3d77ba3fa3090c
+  c16< ERR PUT not_member
+c17> GET music x-y_z
+  c17< DATA music x-y_z size=44 md5=0bef3b6fca3a4687002cdad7fe8604e6
+  c17< OK GET music x-y_z
+c18> SAY zzzzzzzzzzzzzzzz _o$#HF ,.Pv}rDM3e +y7) ,_0`}< c9sz#L
+  c18< ERR SAY not_member
+c17> 
+  c17< ERR ? unknown
+c16> PUT general x-y_z 1244 |rand=3100015:1244
+  c16< ERR PUT not_member
+c18> SAY r1 L&1 8:QWO/#If RGwq"msh
+  c18< OK SAY r1 2
+  c18< EVENT r1 2 MSG dave L&1 8:QWO/#If RGwq"msh
+c19 connect
+c18> GET r1 notes.txt
+  c18< ERR GET no_such_file
+c17> JOIN music
+  c17< ERR JOIN already_member
+c18> PUT general a
+  c18< ERR PUT invalid
+c18> SAY r1 Gp0 y!PMt =}hJ%sYV&*
+  c18< OK SAY r1 3
+  c18< EVENT r1 3 MSG dave Gp0 y!PMt =}hJ%sYV&*
+c19> NICK Grace_1
+  c19< OK NICK
+c16> PUT music ffffffffffffffffffffffffffffffff 26 |hex=3e6bc59d09325cf2cff68501de0c89d4087da1573032c047d333
+  c16< OK PUT music ffffffffffffffffffffffffffffffff
+  c16< EVENT music 10 FILE frank ffffffffffffffffffffffffffffffff 26
+  c17< EVENT music 10 FILE frank ffffffffffffffffffffffffffffffff 26
+c19> TELL eve Bi C{nNI8V7z ,1k$?ZI`] fO;5b Ttz3d> ?U-$( -j1q8L
+  c17< PRIV Grace_1 Bi C{nNI8V7z ,1k$?ZI`] fO;5b Ttz3d> ?U-$( -j1q8L
+  c19< OK TELL
+c18> JOIN general
+  c18< OK JOIN general 0
+  c18< EVENT general 1 JOIN dave
+c17 close
+  ~any-order
+  c16< EVENT music 11 LEAVE eve
+c19> PUT R_2 ggggggggggggggggggggggggggggggggg 96426 |rand=3100016:96426
+  c19< ERR PUT invalid
+c19> JOIN r1
+  c18< EVENT r1 4 JOIN Grace_1
+  c19< OK JOIN r1 0
+  c19< EVENT r1 4 JOIN Grace_1
+c18> nick alice
+  c18< ERR ? unknown
+c16> NICK carol
+  c16< ERR NICK already_registered
+c16> LEAVE
+  c16< ERR LEAVE invalid
+c19> SAY r1 OKc1N>t @3qxvY DU?4m'FG F Rhx43 ?un;8 <Jcm_ fk
+  c18< EVENT r1 5 MSG Grace_1 OKc1N>t @3qxvY DU?4m'FG F Rhx43 ?un;8 <Jcm_ fk
+  c19< OK SAY r1 5
+  c19< EVENT r1 5 MSG Grace_1 OKc1N>t @3qxvY DU?4m'FG F Rhx43 ?un;8 <Jcm_ fk
+c16> JOIN games
+  c16< OK JOIN games 0
+  c16< EVENT games 1 JOIN frank
+c19 close
+  ~any-order
+  c18< EVENT r1 6 LEAVE Grace_1
+c18> LEAVE
+  c18< ERR LEAVE invalid
+c18> SAY r1 Oo+LvMaZ O Vz[*6,R{uQ
+  c18< OK SAY r1 7
+  c18< EVENT r1 7 MSG dave Oo+LvMaZ O Vz[*6,R{uQ
+c18> GET music x-y_z
+  c18< ERR GET not_member
+c16> TELL dave 37z fH2(d( P'w> ^'\hqvp S#RBs
+  c16< OK TELL
+  c18< PRIV frank 37z fH2(d( P'w> ^'\hqvp S#RBs
+c18> SAY music zk4&./' 8bqo ~.Ujf1v"E xNk_7 y+\>
+  c18< ERR SAY not_member
+c16> TELL dave 54m&ciY< :nlwpXF 4nVw;
+  c16< OK TELL
+  c18< PRIV frank 54m&ciY< :nlwpXF 4nVw;
+c16> HELLO
+  c16< ERR ? unknown
+c18> JOIN general
+  c18< ERR JOIN already_member
+c16> SAY music /zmS cnFLH;x7b2 OfQC:"l7 "dXk\ @,ATx52y \] /2LR8d~
+  c16< OK SAY music 12
+  c16< EVENT music 12 MSG frank /zmS cnFLH;x7b2 OfQC:"l7 "dXk\ @,ATx52y \] /2LR8d~
+c16> PUT bad! a 615 |rand=3100017:615
+  c16< ERR PUT invalid
+c16> JOIN music
+  c16< ERR JOIN already_member
+c16> SAY games 2 BSX, *}Mo\t15U! X-P_wHB> Gk76J9iZD lo'J] ")ZE 7F
+  c16< OK SAY games 2
+  c16< EVENT games 2 MSG frank 2 BSX, *}Mo\t15U! X-P_wHB> Gk76J9iZD lo'J] ")ZE 7F
+c18> SAY general M < 3ya'(P k_BUo]$I p$=L$# VZ IH= ,mCa4
+  c18< OK SAY general 2
+  c18< EVENT general 2 MSG dave M < 3ya'(P k_BUo]$I p$=L$# VZ IH= ,mCa4
+c18> SAY r1 uEBY98<b f8x#G" h5ze:2!- c!B73>vA ^A}u ?6,Pj( ""8"i-
+  c18< OK SAY r1 8
+  c18< EVENT r1 8 MSG dave uEBY98<b f8x#G" h5ze:2!- c!B73>vA ^A}u ?6,Pj( ""8"i-
+c16> PUT general README 166713 |rand=3100018:166713
+  c16< ERR PUT not_member
+c16> GET zzzzzzzzzzzzzzzz .hidden
+  c16< ERR GET invalid
+c18> PUT rrrrrrrrrrrrrrrrr ffffffffffffffffffffffffffffffff 3 |hex=9916f4
+  c18< ERR PUT invalid
+c16> SAY games K^y/XE w{tS!i&*x tgypj{N%7g
+  c16< OK SAY games 3
+  c16< EVENT games 3 MSG frank K^y/XE w{tS!i&*x tgypj{N%7g
+c16> PUT games data.bin 40 |hex=ff2adf0189ef811f42ba3bc42c29ecf2e26ebba0e67e66ab19bc53b260e1f3ef387d12aad3ae64dc
+  c16< OK PUT games data.bin
+  c16< EVENT games 4 FILE frank data.bin 40
+c16> PUTT r f 3
+  c16< ERR ? unknown
+c18> JOIN general
+  c18< ERR JOIN already_member
+c16> PUT r1 f 1e3
+  ~any-order
+  c16<< EOF
+c18> SAY r1 }b4=<dU SIx[
+  c18< OK SAY r1 9
+  c18< EVENT r1 9 MSG dave }b4=<dU SIx[
+c18> SAY general Vs0 f z)S1BG1kNo HYz]`yLnT
+  c18< OK SAY general 3
+  c18< EVENT general 3 MSG dave Vs0 f z)S1BG1kNo HYz]`yLnT
+c18> HELLO
+  c18< ERR ? unknown
+c18> !raw 16383
+  c18< ERR ? unknown
+c18> PUT r1 x-y_z 40 |hex=d66646eb8b51fff1eee6e7dc15890152ff6d41d3d626f9505307d85288f8f4e99730610f52ab86ad
+  c18< OK PUT r1 x-y_z
+  c18< EVENT r1 10 FILE dave x-y_z 40
+c18> GET r1 x-y_z
+  c18< DATA r1 x-y_z size=40 md5=cecfd771465523e4116861380e1f1d24
+  c18< OK GET r1 x-y_z
+c18> PUT R_2 ffffffffffffffffffffffffffffffff 145 |rand=3100019:145
+  c18< ERR PUT not_member
+c18> nick alice
+  c18< ERR ? unknown
+c18> PUT general notes.txt 09 |hex=e869e40cbae1b6143c
+  c18< OK PUT general notes.txt
+  c18< EVENT general 4 FILE dave notes.txt 9
+c18> SAY general    P2
+  c18< OK SAY general 5
+  c18< EVENT general 5 MSG dave    P2
+c20 connect
+c18> SAY lobby k:<``3YCo 3Xrv8T+F y* 2F_{ Z9/XFQB<w I \$5)X<kq
+  c18< ERR SAY not_member
+c18> JOIN general
+  c18< ERR JOIN already_member
+c18> SAY r1 w!8%-D rBOO\UnP
+  c18< OK SAY r1 11
+  c18< EVENT r1 11 MSG dave w!8%-D rBOO\UnP
+c18> JOIN music
+  c18< OK JOIN music 0
+  c18< EVENT music 14 JOIN dave
+c20> TELL alice yo
+  c20< ERR TELL not_registered
+c18> QUIT
+  ~any-order
+  c18< OK QUIT
+  c18<< EOF
+c20> NICK frank
+  c20< OK NICK
+c20> SAY
+  c20< ERR SAY invalid
+c20> TELL a-b !c?3Pdf>W9 ,3 3Ci8S{ <yfLJ< ,v
+  c20< ERR TELL invalid
+c20> SAY music 9L@uTc+fP Ioq=f 0 t.`zK 3+{A
+  c20< ERR SAY not_member
+c20> JOIN music
+  c20< OK JOIN music 0
+  c20< EVENT music 16 JOIN frank
+c20> TELL frank U ]uE 8ru^H~ `%Sd I}rQM 8kI>) 4&mDn
+  c20< OK TELL
+  c20< PRIV frank U ]uE 8ru^H~ `%Sd I}rQM 8kI>) 4&mDn
+c20> TELL frank >mL>Yup` &woF]"SV /hnG
+  c20< OK TELL
+  c20< PRIV frank >mL>Yup` &woF]"SV /hnG
+c20> SAY music Dy&TG6L hb-} 3 eVUCaUbD/j p>gcXmJ'k +$#sJ
+  c20< OK SAY music 17
+  c20< EVENT music 17 MSG frank Dy&TG6L hb-} 3 eVUCaUbD/j p>gcXmJ'k +$#sJ
+c20> SAY music @%f 6$ s5 ~2_>q ?l{
+  c20< OK SAY music 18
+  c20< EVENT music 18 MSG frank @%f 6$ s5 ~2_>q ?l{
+c20> SAY music Pug3n 33 %nw orJ@B2. [%E;D 3UE:^F6w!a )J&d Ho
+  c20< OK SAY music 19
+  c20< EVENT music 19 MSG frank Pug3n 33 %nw orJ@B2. [%E;D 3UE:^F6w!a )J&d Ho
+c20> JOIN R_2
+  c20< OK JOIN R_2 0
+  c20< EVENT R_2 5 JOIN frank
+c20> NICK xxxxxxxxxxxxxxxx
+  c20< ERR NICK already_registered
+c20> SAY music c*STCPk W :*=
+  c20< OK SAY music 20
+  c20< EVENT music 20 MSG frank c*STCPk W :*=
+c20> JOIN general
+  c20< OK JOIN general 0
+  c20< EVENT general 7 JOIN frank
+c20> JOIN general
+  c20< ERR JOIN already_member
+c20 close
+  ~any-order
+c21 connect
+c21> NICK frank
+  c21< OK NICK
+c21> TELL frank    / CgZ!u!, pcCQ h- J&tB !`2fKfk
+  c21< OK TELL
+  c21< PRIV frank    / CgZ!u!, pcCQ h- J&tB !`2fKfk
+c21> JOIN r1
+  c21< OK JOIN r1 0
+  c21< EVENT r1 13 JOIN frank
+c21> JOIN r1
+  c21< ERR JOIN already_member
+c21> LEAVE music
+  c21< ERR LEAVE not_member
+c21> GET r1 x-y_z
+  c21< DATA r1 x-y_z size=40 md5=cecfd771465523e4116861380e1f1d24
+  c21< OK GET r1 x-y_z
+c21> JOIN games
+  c21< OK JOIN games 0
+  c21< EVENT games 6 JOIN frank
+c21> NICK carol
+  c21< ERR NICK already_registered
+c21> SAY r1 LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+  c21< ERR SAY invalid
+c21> GET r1 README
+  c21< ERR GET no_such_file
+c21> JOIN games
+  c21< ERR JOIN already_member
+c21> SAY games @(q]Wb&u} >W6*FQE V=% F(o"us+S %MQ0$. O5 sc)wz
+  c21< OK SAY games 7
+  c21< EVENT games 7 MSG frank @(q]Wb&u} >W6*FQE V=% F(o"us+S %MQ0$. O5 sc)wz
+c22 connect
+c22> NICK alice
+  c22< OK NICK
+c22> NICK xxxxxxxxxxxxxxxxx
+  c22< ERR NICK invalid
+c22> SAY zzzzzzzzzzzzzzzz LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+  c22< ERR SAY not_member
+c22> JOIN R_2
+  c22< OK JOIN R_2 0
+  c22< EVENT R_2 7 JOIN alice
+c21> PUT games b.tar.gz 24 |hex=df16ea6e140745c11bcc4ce422f9aeca5f0f4b643eef89cf
+  c21< OK PUT games b.tar.gz
+  c21< EVENT games 8 FILE frank b.tar.gz 24
+c21> PUT r1 ffffffffffffffffffffffffffffffff 7 |hex=87aabbf0928c67
+  c21< OK PUT r1 ffffffffffffffffffffffffffffffff
+  c21< EVENT r1 14 FILE frank ffffffffffffffffffffffffffffffff 7
+c22> 
+  c22< ERR ? unknown
+c22> PUT R_2 notes.txt 2180 |rand=3100020:2180
+  c22< OK PUT R_2 notes.txt
+  c22< EVENT R_2 8 FILE alice notes.txt 2180
+c21> JOIN  zzzzzzzzzzzzzzzz
+  c21< ERR JOIN invalid
+c22> JOIN R_2
+  c22< ERR JOIN already_member
+c22> GET R_2 notes.txt
+  c22< DATA R_2 notes.txt size=2180 md5=01ebfefde51d4935bf11f6156cc91c66
+  c22< OK GET R_2 notes.txt
+c21> GET zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff
+  c21< ERR GET not_member
+c21> PUT general notes.txt 2 |hex=5279
+  c21< ERR PUT not_member
+c22> SAY R_2  *aOJekZUA
+  c22< OK SAY R_2 9
+  c22< EVENT R_2 9 MSG alice  *aOJekZUA
+c22> SAY R_2 LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+  c22< OK SAY R_2 10
+  c22< EVENT R_2 10 MSG alice LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+!kill 0
+  ~any-order
+  c21< RESET games
+  c21< RESET r1
+  c22< RESET R_2
+c21> PUT music ffffffffffffffffffffffffffffffff 43 |hex=d9c360e633fc58bfcaf978c93604b065ba2a8d5309e86ce9f11d8e388868f802bb630f8356e9e5fe68f027
+  c21< ERR PUT not_member
+c21> NICK bad!
+  c21< ERR NICK invalid
+c22> QUIT
+  ~any-order
+  c22< OK QUIT
+  c22<< EOF
+c23 connect
+c21> SAY r1 LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+  c21< ERR SAY invalid
+c21> PUT r1 f abc
+  ~any-order
+  c21<< EOF
+c23> NICK dave
+  c23< OK NICK
+c23> SAY r1 pQ6cf.^M (/ Qwf3tq-.:j ib&NjZVx~ g/e;e: .H/(A;`pd>
+  c23< ERR SAY not_member
+c23> JOIN lobby
+  c23< OK JOIN lobby 0
+  c23< EVENT lobby 1 JOIN dave
+c23> JOIN lobby
+  c23< ERR JOIN already_member
+c24 connect
+c24> NICK bob
+  c24< OK NICK
+c23> LEAVE lobby
+  c23< OK LEAVE lobby
+  c23< EVENT lobby 2 LEAVE dave
+c24> PUT zzzzzzzzzzzzzzzz notes.txt 19 |hex=400b7ccbc771e50b914aec0c3ef5c9db1ebdc9
+  c24< ERR PUT not_member
+c23> PUT r1 notes.txt 13 |hex=e6cee7f41c70cd6acc358a67f3
+  c23< ERR PUT not_member
+c23> PUT  notes.txt 27 |hex=cfc59548c3c0a438b236ec5a606e943ccc48bbaab4aad29411d8e3
+  c23< ERR PUT invalid
+c24> SAY zzzzzzzzzzzzzzzz S>8\Yel[]F +]V#}?C>l s ic4()p{Ql (yU>rAem No\ S\b#UA1
+  c24< ERR SAY not_member
+c23> SAY zzzzzzzzzzzzzzzz ZOgMq) :2x8~; Fb .4 ? fF5#RB%EaP z ZGZX6>i
+  c23< ERR SAY not_member
+c24> LEAVE 
+  c24< ERR LEAVE invalid
+c24> LEAVE R_2
+  c24< ERR LEAVE not_member
+c24> SAY bad!    q&R!] e0USBX" JB`aRwQ Y PEhQUK9 ,J_OB58L'g Xk_?c#lov
+  c24< ERR SAY invalid
+c23> JOIN general
+  c23< OK JOIN general 0
+  c23< EVENT general 1 JOIN dave
+c23> SAY general Pb`;+iC~ YM^\n(/bR %DhKn
+  c23< OK SAY general 2
+  c23< EVENT general 2 MSG dave Pb`;+iC~ YM^\n(/bR %DhKn
+c23> PUT a.b notes.txt 22 |hex=23ea9a80ca5b16bdb3cf87811aab4b03531f1d67297a
+  c23< ERR PUT invalid
+c24> GET zzzzzzzzzzzzzzzz README
+  c24< ERR GET not_member
+c24> !raw 16384
+  c24< ERR ? unknown
+c23> PUT general a 39 |hex=b85a4263ee95b5b9f54f95d1d7285d5853e0aaf658933dfe554db4d1b24cba67aae28fc24c0bb2
+  c23< OK PUT general a
+  c23< EVENT general 3 FILE dave a 39
+c24> GET games data.bin
+  c24< ERR GET not_member
+c23> JOIN lobby
+  c23< OK JOIN lobby 0
+  c23< EVENT lobby 3 JOIN dave
+c24> PUT general b.tar.gz 153428 |rand=3100021:153428
+  c24< ERR PUT not_member
+c23> PUT music b.tar.gz 20 |hex=c0f67ae2c4ceb6f9b46d156c6140961e9241419d
+  c23< ERR PUT not_member
+c23> SAY general iN-\BJM$ n-yJ9 Jw ~f?Yo Ne[zz;8i ) {%T
+  c23< OK SAY general 4
+  c23< EVENT general 4 MSG dave iN-\BJM$ n-yJ9 Jw ~f?Yo Ne[zz;8i ) {%T
+c23> GET general bad/x
+  c23< ERR GET invalid
+c25 connect
+c23> TELL dave sf0.
+  c23< OK TELL
+  c23< PRIV dave sf0.
+c24> SAY music QGUTkNW3S 4jYby$_wo" D@%js 0( Nx)zI g9l=!48& 5by6LmzPsH M['B+Jz&xV
+  c24< ERR SAY not_member
+c24> PUT r1 notes.txt 163352 |rand=3100022:163352
+  c24< ERR PUT not_member
+c26 connect
+c25> LEAVE r1
+  c25< ERR LEAVE not_registered
+c26> NICK a b
+  c26< ERR NICK invalid
+c25> NICK h
+  c25< OK NICK
+c23> TELL bob MyI8VBpP5  6jZ
+  c23< OK TELL
+  c24< PRIV dave MyI8VBpP5  6jZ
+c26> NICK eve
+  c26< OK NICK
+c26> GET bad! README
+  c26< ERR GET invalid
+c25> PUT games a 46 |hex=97a3187081e0753c12cd66bfd2c3a608c935a1faa018fbe5a618c6e06020b9ea11e62231f708c07a64bf8e28d073
+  c25< ERR PUT not_member
+c23> TELL dave dg n c7 L
+  c23< OK TELL
+  c23< PRIV dave dg n c7 L
+c23> LEAVE general
+  c23< OK LEAVE general
+  c23< EVENT general 5 LEAVE dave
+c24> PUT general a 18 |hex=825d7b5134e4e60f55284135d2420e80ee11
+  c24< ERR PUT not_member
+c26> GET zzzzzzzzzzzzzzzz notes.txt
+  c26< ERR GET not_member
+c23> JOIN zzzzzzzzzzzzzzzz
+  c23< OK JOIN zzzzzzzzzzzzzzzz 0
+  c23< EVENT zzzzzzzzzzzzzzzz 1 JOIN dave
+c26> PUT general b.tar.gz 142542 |rand=3100023:142542
+  c26< ERR PUT not_member
+c24> TELL dave YTb nkue! o I[PR
+  c23< PRIV bob YTb nkue! o I[PR
+  c24< OK TELL
+c23> PUT R_2 x-y_z 0126 |rand=3100024:126
+  c23< ERR PUT not_member
+c26> JOIN r1
+  c26< OK JOIN r1 0
+  c26< EVENT r1 1 JOIN eve
+c23> LEAVE music
+  c23< ERR LEAVE not_member
+c26> LEAVE r1
+  c26< OK LEAVE r1
+  c26< EVENT r1 2 LEAVE eve
+c25> JOIN general
+  c25< OK JOIN general 0
+  c25< EVENT general 6 JOIN h
+c24> JOIN R_2
+  c24< OK JOIN R_2 0
+  c24< EVENT R_2 1 JOIN bob
+c24> GET lobby a
+  c24< ERR GET not_member
+c26> HELLO
+  c26< ERR ? unknown
+c26> GET music x-y_z
+  c26< ERR GET not_member
+c23> PUT lobby a 6 |hex=b901cb309604
+  c23< OK PUT lobby a
+  c23< EVENT lobby 4 FILE dave a 6
+c25> GET general a
+  c25< DATA general a size=39 md5=3c96ae1e876064ea9a844c4c41336a32
+  c25< OK GET general a
+c23> SAY general OmziKl!= bSVgVj\Xu T NN}sTKM $38 2AWIHd?^ hOzI({N.
+  c23< ERR SAY not_member
+c24> GET R_2 bad/x
+  c24< ERR GET invalid
+c26> LEAVE lobby
+  c26< ERR LEAVE not_member
+c23> QUIT now
+  c23< ERR QUIT invalid
+c23> PUT zzzzzzzzzzzzzzzz b.tar.gz 5 |hex=abf23cf12b
+  c23< OK PUT zzzzzzzzzzzzzzzz b.tar.gz
+  c23< EVENT zzzzzzzzzzzzzzzz 2 FILE dave b.tar.gz 5
+c26> TELL bad! 3_j&7H} 9M QBpokV kcK}3nD;d/ SK/
+  c26< ERR TELL invalid
+!shutdown
+  c23< BYE
+  c23<< EOF
+  c24< BYE
+  c24<< EOF
+  c25< BYE
+  c25<< EOF
+  c26< BYE
+  c26<< EOF
+  exit 0
+  disk general/a size=39 md5=3c96ae1e876064ea9a844c4c41336a32
+  disk lobby/a size=6 md5=d4d35112e1bdcb96568e0a2a2719f4c1
+  disk zzzzzzzzzzzzzzzz/b.tar.gz size=5 md5=40fc4966bfc54ec5c852413ef9688666

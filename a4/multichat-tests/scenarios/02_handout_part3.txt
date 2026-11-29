@@ -1,0 +1,31 @@
+# Handout Part 3 example
+# config: -w 2 -t 4 -q 64 -o 1048576
+c1 connect
+c2 connect
+c1> NICK alice
+  c1< OK NICK
+c1> JOIN general
+  c1< OK JOIN general 0
+  c1< EVENT general 1 JOIN alice
+c2> NICK bob
+  c2< OK NICK
+c2> JOIN general
+  c1< EVENT general 2 JOIN bob
+  c2< OK JOIN general 0
+  c2< EVENT general 2 JOIN bob
+c1> PUT general notes.txt 12 |hex=68656c6c6f20776f726c640a
+  c1< OK PUT general notes.txt
+  c1< EVENT general 3 FILE alice notes.txt 12
+  c2< EVENT general 3 FILE alice notes.txt 12
+c2> GET general notes.txt
+  c2< DATA general notes.txt size=12 md5=6f5902ac237024bdd0c176cb93063dc4
+  c2< OK GET general notes.txt
+c1> PUT general notes.txt 3 |hex=68690a
+  c1< ERR PUT exists
+!shutdown
+  c1< BYE
+  c1<< EOF
+  c2< BYE
+  c2<< EOF
+  exit 0
+  disk general/notes.txt size=12 md5=6f5902ac237024bdd0c176cb93063dc4

@@ -1,0 +1,1132 @@
+# random scenario, seed 42, 450 steps
+# config: -w 1 -t 1 -q 4 -o 1048576 -s 0
+c1 connect
+c1> NICK bob
+  c1< OK NICK
+c1> JOIN general
+  c1< OK JOIN general 0
+  c1< EVENT general 1 JOIN bob
+c1> SAY general RJtBRnl mTS:Hf6 pWk(L,"U]
+  c1< OK SAY general 2
+  c1< EVENT general 2 MSG bob RJtBRnl mTS:Hf6 pWk(L,"U]
+c1> GET R_2 ffffffffffffffffffffffffffffffff
+  c1< ERR GET not_member
+c1> SAY general Fu7WI.-)C hDeOZI B[
+  c1< OK SAY general 3
+  c1< EVENT general 3 MSG bob Fu7WI.-)C hDeOZI B[
+c1> JOIN games
+  c1< OK JOIN games 0
+  c1< EVENT games 1 JOIN bob
+c1> SAY R_2 t,
+  c1< ERR SAY not_member
+c1> TELL alice I<RoL3u6a #w#n,
+  c1< ERR TELL no_such_user
+c1> TELL bob  o NEhE[k !i qq?8(vH^: B*-z+NZ 4%5pFC Rc (D}Caj=,hD
+  c1< OK TELL
+  c1< PRIV bob  o NEhE[k !i qq?8(vH^: B*-z+NZ 4%5pFC Rc (D}Caj=,hD
+c1> SAY games   ymm?3T2 7g~><mh RnFyy&5 2xJ Fj4(mg>* l v0!9 ZhvW
+  c1< OK SAY games 2
+  c1< EVENT games 2 MSG bob   ymm?3T2 7g~><mh RnFyy&5 2xJ Fj4(mg>* l v0!9 ZhvW
+c1> PUT games b.tar.gz 4 |hex=1fa01d19
+  c1< OK PUT games b.tar.gz
+  c1< EVENT games 3 FILE bob b.tar.gz 4
+c1> JOIN zzzzzzzzzzzzzzzz
+  c1< OK JOIN zzzzzzzzzzzzzzzz 0
+  c1< EVENT zzzzzzzzzzzzzzzz 1 JOIN bob
+c1> SAY lobby ?{[%OHA EHYq/<
+  c1< ERR SAY not_member
+c1> PUT general b.tar.gz 23 |hex=237dbd9150e09a04993544873b364f8b906baf6887fa80
+  c1< OK PUT general b.tar.gz
+  c1< EVENT general 4 FILE bob b.tar.gz 23
+c1> GET games b.tar.gz
+  c1< DATA games b.tar.gz size=4 md5=496b512c6c14e0a4b7e0ce09d3f54f45
+  c1< OK GET games b.tar.gz
+c1> TELL bob eV{(s3qfN fTA`F/ T)
+  c1< OK TELL
+  c1< PRIV bob eV{(s3qfN fTA`F/ T)
+c1> NICK na.me
+  c1< ERR NICK invalid
+c1> JOIN r1
+  c1< OK JOIN r1 0
+  c1< EVENT r1 1 JOIN bob
+c1> SAY zzzzzzzzzzzzzzzz z6SN Cd?y QJiJS<$ ~&QdoHw Hen;3SO3:$ X] Gf=3 %
+  c1< OK SAY zzzzzzzzzzzzzzzz 2
+  c1< EVENT zzzzzzzzzzzzzzzz 2 MSG bob z6SN Cd?y QJiJS<$ ~&QdoHw Hen;3SO3:$ X] Gf=3 %
+c1> SAY zzzzzzzzzzzzzzzz #N/0P _L(qy1/
+  c1< OK SAY zzzzzzzzzzzzzzzz 3
+  c1< EVENT zzzzzzzzzzzzzzzz 3 MSG bob #N/0P _L(qy1/
+c1> SAY music 44~B$8v? K$ QlE~NCzsdf 8'j6 ,]y+_X@ Fs>-an2
+  c1< ERR SAY not_member
+c1> nick alice
+  c1< ERR ? unknown
+c1> PUT zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff 3544 |rand=4200001:3544
+  c1< OK PUT zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff
+  c1< EVENT zzzzzzzzzzzzzzzz 4 FILE bob ffffffffffffffffffffffffffffffff 3544
+c1> LEAVE r1
+  c1< OK LEAVE r1
+  c1< EVENT r1 2 LEAVE bob
+c1> SAY games *krtDX =Bi 0Q*71hA X{_c]W9 T X1&*:
+  c1< OK SAY games 4
+  c1< EVENT games 4 MSG bob *krtDX =Bi 0Q*71hA X{_c]W9 T X1&*:
+c1> SAY games "&d }[?dk<2 7xg WPB6P WJ1Gk8 * S >i>f
+  c1< OK SAY games 5
+  c1< EVENT games 5 MSG bob "&d }[?dk<2 7xg WPB6P WJ1Gk8 * S >i>f
+c2 connect
+c1> LEAVE general
+  c1< OK LEAVE general
+  c1< EVENT general 5 LEAVE bob
+c2> NICK bob
+  c2< ERR NICK taken
+!kill 0
+  ~any-order
+  c1< RESET games
+  c1< RESET zzzzzzzzzzzzzzzz
+c2> NICK na.me
+  c2< ERR NICK invalid
+c1> JOIN games
+  c1< OK JOIN games 0
+  c1< EVENT games 1 JOIN bob
+c2> JOIN lobby
+  c2< ERR JOIN not_registered
+c1> SAY games 1 n3U.6=t3 %>I &973}IPFlJ F7['/WRd Px!BTHRJ
+  c1< OK SAY games 2
+  c1< EVENT games 2 MSG bob 1 n3U.6=t3 %>I &973}IPFlJ F7['/WRd Px!BTHRJ
+c3 connect
+c1> SAY games clLCZ-FN V8(^S2(QT_ INGDp\yO &- yB9 \}^;K yL UwMb
+  c1< OK SAY games 3
+  c1< EVENT games 3 MSG bob clLCZ-FN V8(^S2(QT_ INGDp\yO &- yB9 \}^;K yL UwMb
+c4 connect
+c2> NICK bob
+  c2< ERR NICK taken
+c3> NICK carol
+  c3< OK NICK
+c3 close
+  ~any-order
+c1> SAY games Fp 1:;"C%W54 }2N[" ' A,
+  c1< OK SAY games 4
+  c1< EVENT games 4 MSG bob Fp 1:;"C%W54 }2N[" ' A,
+c1> JOIN games
+  c1< ERR JOIN already_member
+c1> SAY games ,}?z2 *C Isj v
+  c1< OK SAY games 5
+  c1< EVENT games 5 MSG bob ,}?z2 *C Isj v
+c2> NICK Grace_1
+  c2< OK NICK
+c4> NICK alice
+  c4< OK NICK
+c4> SAY general ]fw8%
+  c4< ERR SAY not_member
+c4> GET R_2 ffffffffffffffffffffffffffffffff
+  c4< ERR GET not_member
+c2> PUT r1 ffffffffffffffffffffffffffffffff 74619 |rand=4200002:74619
+  c2< ERR PUT not_member
+c2> NICK two words
+  c2< ERR NICK invalid
+c4> NICK h
+  c4< ERR NICK already_registered
+c1> LEAVE games
+  c1< OK LEAVE games
+  c1< EVENT games 6 LEAVE bob
+c1> SAY r1 d, E=uN(b(0lC 7p @+L =I198F6(s y;$riJ1 #IaK\M {?!t5&9SQ(
+  c1< ERR SAY not_member
+c4> SAY zzzzzzzzzzzzzzzz 8=WX?>
+  c4< ERR SAY not_member
+c4> SAY zzzzzzzzzzzzzzzz \ 0>t 8H "-Y>kQ WO,+!*e"i ,`KD 3m 4v
+  c4< ERR SAY not_member
+c2> SAY music wk' "`E@{sD .G6G/b7K
+  c2< ERR SAY not_member
+c4> SAY games X9nE ]T]L_Lc Jb[`g:@ D:TC. "G~\
+  c4< ERR SAY not_member
+c4> PUT rrrrrrrrrrrrrrrrr notes.txt 150647 |rand=4200003:150647
+  c4< ERR PUT invalid
+c4> NICK frank
+  c4< ERR NICK already_registered
+c2> GET zzzzzzzzzzzzzzzz .hidden
+  c2< ERR GET invalid
+c2> GET general .hidden
+  c2< ERR GET invalid
+c1> GET games data.bin
+  c1< ERR GET not_member
+c4> SAY general V~~H{W.V ~D
+  c4< ERR SAY not_member
+c4> SAY zzzzzzzzzzzzzzzz orfeM@o E& X6V 1}t1>m!'0 e-VB4
+  c4< ERR SAY not_member
+c2> TELL frank p6l? <.;c Q q[Ai A}BDQs;aJ
+  c2< ERR TELL no_such_user
+c1> JOIN
+  c1< ERR JOIN invalid
+c1> JOIN lobby
+  c1< OK JOIN lobby 0
+  c1< EVENT lobby 1 JOIN bob
+c2> GET general .hidden
+  c2< ERR GET invalid
+c4> JOIN zzzzzzzzzzzzzzzz
+  c4< OK JOIN zzzzzzzzzzzzzzzz 0
+  c4< EVENT zzzzzzzzzzzzzzzz 1 JOIN alice
+!kill 0
+  ~any-order
+  c1< RESET lobby
+  c4< RESET zzzzzzzzzzzzzzzz
+c2> SAY games P: iqJ
+  c2< ERR SAY not_member
+c4> TELL alice \B35D0R6Z mO2O/GV
+  c4< OK TELL
+  c4< PRIV alice \B35D0R6Z mO2O/GV
+c1> JOIN zzzzzzzzzzzzzzzz
+  c1< OK JOIN zzzzzzzzzzzzzzzz 0
+  c1< EVENT zzzzzzzzzzzzzzzz 1 JOIN bob
+c5 connect
+c4> PUT zzzzzzzzzzzzzzzz data.bin 78486 |rand=4200004:78486
+  c4< ERR PUT not_member
+c2> JOIN zzzzzzzzzzzzzzzz
+  c1< EVENT zzzzzzzzzzzzzzzz 2 JOIN Grace_1
+  c2< OK JOIN zzzzzzzzzzzzzzzz 0
+  c2< EVENT zzzzzzzzzzzzzzzz 2 JOIN Grace_1
+c4> JOIN R_2
+  c4< OK JOIN R_2 0
+  c4< EVENT R_2 1 JOIN alice
+c1> TELL alice _NRSa s[? is.dl^B
+  c1< OK TELL
+  c4< PRIV bob _NRSa s[? is.dl^B
+c4> GET R_2 notes.txt
+  c4< ERR GET no_such_file
+c1> PUT zzzzzzzzzzzzzzzz b.tar.gz 33 |hex=3ab0dc3891f99d1770ca1c03689a6c468294a73d03fedc5942c275b524cb15df09
+  c1< OK PUT zzzzzzzzzzzzzzzz b.tar.gz
+  c1< EVENT zzzzzzzzzzzzzzzz 3 FILE bob b.tar.gz 33
+  c2< EVENT zzzzzzzzzzzzzzzz 3 FILE bob b.tar.gz 33
+c5> NICK Grace_1
+  c5< ERR NICK taken
+c5> NICK h
+  c5< OK NICK
+c4> JOIN music
+  c4< OK JOIN music 0
+  c4< EVENT music 1 JOIN alice
+c1> SAY zzzzzzzzzzzzzzzz $. ^$ SS<s
+  c1< OK SAY zzzzzzzzzzzzzzzz 4
+  c1< EVENT zzzzzzzzzzzzzzzz 4 MSG bob $. ^$ SS<s
+  c2< EVENT zzzzzzzzzzzzzzzz 4 MSG bob $. ^$ SS<s
+c1> JOIN R_2
+  c1< OK JOIN R_2 0
+  c1< EVENT R_2 2 JOIN bob
+  c4< EVENT R_2 2 JOIN bob
+c5> PUT games data.bin 147873 |rand=4200005:147873
+  c5< ERR PUT not_member
+c4> GET music bad/x
+  c4< ERR GET invalid
+c5> LEAVE zzzzzzzzzzzzzzzz
+  c5< ERR LEAVE not_member
+c1> TELL h ]>yP:8#t
+  c1< OK TELL
+  c5< PRIV bob ]>yP:8#t
+c1> LEAVE zzzzzzzzzzzzzzzz
+  c1< OK LEAVE zzzzzzzzzzzzzzzz
+  c1< EVENT zzzzzzzzzzzzzzzz 5 LEAVE bob
+  c2< EVENT zzzzzzzzzzzzzzzz 5 LEAVE bob
+c2> SAY zzzzzzzzzzzzzzzz iQm)~X
+  c2< OK SAY zzzzzzzzzzzzzzzz 6
+  c2< EVENT zzzzzzzzzzzzzzzz 6 MSG Grace_1 iQm)~X
+c2> SAY zzzzzzzzzzzzzzzz q;=kN)W q/_`^l $UcUNxB !yCrtj m#*^e
+  c2< OK SAY zzzzzzzzzzzzzzzz 7
+  c2< EVENT zzzzzzzzzzzzzzzz 7 MSG Grace_1 q;=kN)W q/_`^l $UcUNxB !yCrtj m#*^e
+c2> JOIN zzzzzzzzzzzzzzzz
+  c2< ERR JOIN already_member
+c5> JOIN R_2
+  c1< EVENT R_2 3 JOIN h
+  c4< EVENT R_2 3 JOIN h
+  c5< OK JOIN R_2 0
+  c5< EVENT R_2 3 JOIN h
+c5> SAY R_2 ~]47KW ^1uz:rGg< V(n+%pKk I5$
+  c1< EVENT R_2 4 MSG h ~]47KW ^1uz:rGg< V(n+%pKk I5$
+  c4< EVENT R_2 4 MSG h ~]47KW ^1uz:rGg< V(n+%pKk I5$
+  c5< OK SAY R_2 4
+  c5< EVENT R_2 4 MSG h ~]47KW ^1uz:rGg< V(n+%pKk I5$
+c5> NICK alice
+  c5< ERR NICK already_registered
+c5> LEAVE R_2
+  c1< EVENT R_2 5 LEAVE h
+  c4< EVENT R_2 5 LEAVE h
+  c5< OK LEAVE R_2
+  c5< EVENT R_2 5 LEAVE h
+c6 connect
+c4> GET music .hidden
+  c4< ERR GET invalid
+c2> GET zzzzzzzzzzzzzzzz notes.txt
+  c2< ERR GET no_such_file
+c2> TELL h   MpgE ."6io@; c,$]E+sL2 ' E]1x//
+  c2< OK TELL
+  c5< PRIV Grace_1   MpgE ."6io@; c,$]E+sL2 ' E]1x//
+c6> NICK h
+  c6< ERR NICK taken
+c7 connect
+c5> SAY general E?,n{Q fT*
+  c5< ERR SAY not_member
+c7> NICK carol
+  c7< OK NICK
+c2> JOIN
+  c2< ERR JOIN invalid
+c1> GET r1 bad/x
+  c1< ERR GET invalid
+c5> SAY r1 Tg>QI V3 4XRx@-@ %Ik2k3
+  c5< ERR SAY not_member
+c6> NICK frank
+  c6< OK NICK
+c7> SAY games 5fT'3J j U$~uds: eqiE<UUX e:t~5VV4j] ^UY >JFodx %X)pHH=5
+  c7< ERR SAY not_member
+c5> SAY general   `O =i(*LM +=_ U$C zr @dU( V7(q'liNY+ ^00]jqO<
+  c5< ERR SAY not_member
+c6> PUT music notes.txt 4293 |rand=4200006:4293
+  c6< ERR PUT not_member
+c4> QUIT
+  ~any-order
+  c1< EVENT R_2 6 LEAVE alice
+  c4< OK QUIT
+  c4<< EOF
+c7> nick alice
+  c7< ERR ? unknown
+c7> SAY lobby {tv?"\:R[f k <
+  c7< ERR SAY not_member
+c7> PUT games b.tar.gz 0044 |hex=cf98e8251e50e1d4f7ed68ae49a0a3b0cc42bd36a37bee3e88e67e48311994c4d67f51a7a06151ffefff9dfe
+  c7< ERR PUT not_member
+c2> TELL h &bn3r UZUfZ [ yU(KjX#5( "`'pq YV )Usz:$ #ffer+Q
+  c2< OK TELL
+  c5< PRIV Grace_1 &bn3r UZUfZ [ yU(KjX#5( "`'pq YV )Usz:$ #ffer+Q
+c2> SAY zzzzzzzzzzzzzzzz R#$&!=[M8c Q~o1{N ; H>{]D\g{ v^,\"Ws`
+  c2< OK SAY zzzzzzzzzzzzzzzz 8
+  c2< EVENT zzzzzzzzzzzzzzzz 8 MSG Grace_1 R#$&!=[M8c Q~o1{N ; H>{]D\g{ v^,\"Ws`
+c6> SAY games = %A) ?9^WOw &R*T~\`< '9yFJ MCMK=A-=! 9S)\JK ]~
+  c6< ERR SAY not_member
+c2> SAY zzzzzzzzzzzzzzzz 9Bz&I _Irn'}EFg C.Dgm0Q+8 `r ( 0>8 >zKPK<hl D&\ew1weY@
+  c2< OK SAY zzzzzzzzzzzzzzzz 9
+  c2< EVENT zzzzzzzzzzzzzzzz 9 MSG Grace_1 9Bz&I _Irn'}EFg C.Dgm0Q+8 `r ( 0>8 >zKPK<hl D&\ew1weY@
+c1> JOIN general
+  c1< OK JOIN general 0
+  c1< EVENT general 1 JOIN bob
+c6> SAY R_2 7IyoQu6<G bRL ~yw'.Z2$Pl
+  c6< ERR SAY not_member
+c6> SAY r1 QM{\] H -Eh/p7 uZ`#= -p.LV CCr9t6:V1_ 8&/BF`;k^ ^=Uj[oh(
+  c6< ERR SAY not_member
+c7> SAY games 5h6q$16[h  7~N\cYGaB
+  c7< ERR SAY not_member
+c1> QUIT
+  ~any-order
+  c1< OK QUIT
+  c1<< EOF
+c7> JOIN zzzzzzzzzzzzzzzz
+  c2< EVENT zzzzzzzzzzzzzzzz 10 JOIN carol
+  c7< OK JOIN zzzzzzzzzzzzzzzz 0
+  c7< EVENT zzzzzzzzzzzzzzzz 10 JOIN carol
+c7> SAY R_2 pw&Y^q acM7 2&WDF6StJ
+  c7< ERR SAY not_member
+c8 connect
+c8> SAY general hi
+  c8< ERR SAY not_registered
+c2> TELL Grace_1 4D*Bhr#
+  c2< OK TELL
+  c2< PRIV Grace_1 4D*Bhr#
+c8> NICK frank
+  c8< ERR NICK taken
+c5> SAY R_2 }w,~2)@gS
+  c5< ERR SAY not_member
+c6> PUT r1 x-y_z 15 |hex=9949ed1dd3d544c67c8268a928e6bd
+  c6< ERR PUT not_member
+c6> SAY general    \/)B9AQMbB p9F_ =AYE(PKW7& NHU$@7
+  c6< ERR SAY not_member
+c6> SAY rrrrrrrrrrrrrrrrr ({{\1
+  c6< ERR SAY invalid
+c5> LEAVE games
+  c5< ERR LEAVE not_member
+c7> !raw 20000
+  ~any-order
+  c2< EVENT zzzzzzzzzzzzzzzz 11 LEAVE carol
+  c7<< EOF
+c6> JOIN R_2
+  c6< OK JOIN R_2 0
+  c6< EVENT R_2 8 JOIN frank
+c2> TELL bob 0
+  c2< ERR TELL no_such_user
+c5> LEAVE lobby
+  c5< ERR LEAVE not_member
+c8> NICK xxxxxxxxxxxxxxxx
+  c8< OK NICK
+c2> JOIN lobby
+  c2< OK JOIN lobby 0
+  c2< EVENT lobby 1 JOIN Grace_1
+c9 connect
+c8> GET general a
+  c8< ERR GET not_member
+c5> SAY
+  c5< ERR SAY invalid
+c6> JOIN lobby
+  c2< EVENT lobby 2 JOIN frank
+  c6< OK JOIN lobby 0
+  c6< EVENT lobby 2 JOIN frank
+c5> GET general bad/x
+  c5< ERR GET invalid
+c6> JOIN zzzzzzzzzzzzzzzz
+  c2< EVENT zzzzzzzzzzzzzzzz 12 JOIN frank
+  c6< OK JOIN zzzzzzzzzzzzzzzz 0
+  c6< EVENT zzzzzzzzzzzzzzzz 12 JOIN frank
+c9>  NICK a
+  c9< ERR ? unknown
+c6> JOIN r1
+  c6< OK JOIN r1 0
+  c6< EVENT r1 1 JOIN frank
+c5> PUT general a 6 |hex=894ec24ec7a2
+  c5< ERR PUT not_member
+c8> SAY music ))$0ndlT l;;PXbL0X \) ]%v` vrIMI@s v3 1M9jU
+  c8< ERR SAY not_member
+c5> LEAVE general
+  c5< ERR LEAVE not_member
+c9> NICK h
+  c9< ERR NICK taken
+c9> NICK dave
+  c9< OK NICK
+!kill 0
+  ~any-order
+  c2< RESET zzzzzzzzzzzzzzzz
+  c2< RESET lobby
+  c6< RESET zzzzzzzzzzzzzzzz
+  c6< RESET r1
+  c6< RESET lobby
+  c6< RESET R_2
+c8> !raw 16384
+  c8< ERR ? unknown
+c6> GET general x-y_z
+  c6< ERR GET not_member
+c9> JOIN general
+  c9< OK JOIN general 0
+  c9< EVENT general 1 JOIN dave
+c5> SAY games r.MEG?t+ Wj5;9{Z #-1*eU_&; nF v<'f[< Q3nbmHC %){-]C5VY
+  c5< ERR SAY not_member
+c2> LEAVE general
+  c2< ERR LEAVE not_member
+c5> SAY zzzzzzzzzzzzzzzz 8m4\_5 iMf=oc <n~vF% (uQ 27DZ,xx.? Yd'z5}2 a=BAJ=i n&xUPz6oH/
+  c5< ERR SAY not_member
+c9> SAY general '}k~r pENoxV $X1
+  c9< OK SAY general 2
+  c9< EVENT general 2 MSG dave '}k~r pENoxV $X1
+c9> PUT general a 29 |hex=1bb704f84563c4fdd1fbd4e3fa552a0f7095108c739356eafd393a89bb
+  c9< OK PUT general a
+  c9< EVENT general 3 FILE dave a 29
+c8> TELL bob e5HSl pEA}-S=' v'rAAh[ &J;&vP
+  c8< ERR TELL no_such_user
+c9> SAY general J _qF +PF !s],I,1 5j.lZ$J 6!P{al ./_Ti&YB
+  c9< OK SAY general 4
+  c9< EVENT general 4 MSG dave J _qF +PF !s],I,1 5j.lZ$J 6!P{al ./_Ti&YB
+c6> GET lobby b.tar.gz
+  c6< ERR GET not_member
+c8> GET zzzzzzzzzzzzzzzz notes.txt
+  c8< ERR GET not_member
+c10 connect
+c10> JOIN R_2
+  c10< ERR JOIN not_registered
+c2> QUIT
+  ~any-order
+  c2< OK QUIT
+  c2<< EOF
+c9> JOIN music
+  c9< OK JOIN music 0
+  c9< EVENT music 1 JOIN dave
+c8> JOIN r1
+  c8< OK JOIN r1 0
+  c8< EVENT r1 1 JOIN xxxxxxxxxxxxxxxx
+c5> SAY music 2>l= aB jq}C%`4b _ p2-q9j
+  c5< ERR SAY not_member
+c8> NICK carol
+  c8< ERR NICK already_registered
+c6> PUT general a 47 |hex=6d4dd2e26f2c33473fc4b3dba1477e8d2b7f910d9a6960c8971b7afdc5397bff2406b8a243c6d7bb58f12508220786
+  c6< ERR PUT not_member
+c9> LEAVE music
+  c9< OK LEAVE music
+  c9< EVENT music 2 LEAVE dave
+c10> NICK bob
+  c10< OK NICK
+c10> QUIT
+  ~any-order
+  c10< OK QUIT
+  c10<< EOF
+c6> TELL h hFl3 6' hN/?wpb=r_ u S%%\HvVq pdQ2I iH+],j@6$
+  c5< PRIV frank hFl3 6' hN/?wpb=r_ u S%%\HvVq pdQ2I iH+],j@6$
+  c6< OK TELL
+c8> GET general a
+  c8< ERR GET not_member
+c11 connect
+c6> JOIN music
+  c6< OK JOIN music 0
+  c6< EVENT music 3 JOIN frank
+c11> PUT general a
+  c11< ERR PUT not_registered
+c6> SAY music Vp#~gwC%fZ 7K
+  c6< OK SAY music 4
+  c6< EVENT music 4 MSG frank Vp#~gwC%fZ 7K
+c8> SAY r1 V}@z*Fta dD*S.-b a?WNnA E1!hs+Jlf
+  c8< OK SAY r1 2
+  c8< EVENT r1 2 MSG xxxxxxxxxxxxxxxx V}@z*Fta dD*S.-b a?WNnA E1!hs+Jlf
+c8> LEAVE lobby
+  c8< ERR LEAVE not_member
+c5> TELL frank Y_PO5I jzr{ tn 57O p&TA5N7
+  c5< OK TELL
+  c6< PRIV h Y_PO5I jzr{ tn 57O p&TA5N7
+c11> NICK frank
+  c11< ERR NICK taken
+c6> !raw 20000
+  ~any-order
+  c6<< EOF
+c9> SAY general
+  c9< ERR SAY invalid
+c9> JOIN general
+  c9< ERR JOIN already_member
+c11> NICK Grace_1
+  c11< OK NICK
+c8> JOINX general
+  c8< ERR ? unknown
+c8> JOIN music
+  c8< OK JOIN music 0
+  c8< EVENT music 6 JOIN xxxxxxxxxxxxxxxx
+c11> JOIN music
+  c8< EVENT music 7 JOIN Grace_1
+  c11< OK JOIN music 0
+  c11< EVENT music 7 JOIN Grace_1
+c8> PUT R_2 README 2867 |rand=4200007:2867
+  c8< ERR PUT not_member
+c8> JOIN general
+  c8< OK JOIN general 0
+  c8< EVENT general 5 JOIN xxxxxxxxxxxxxxxx
+  c9< EVENT general 5 JOIN xxxxxxxxxxxxxxxx
+c5> GET r1 x-y_z
+  c5< ERR GET not_member
+c5> SAY lobby ]XTw
+  c5< ERR SAY not_member
+c5> PUT lobby a 4081 |rand=4200008:4081
+  c5< ERR PUT not_member
+c12 connect
+c13 connect
+c12> NICK alice
+  c12< OK NICK
+c9> say general hi
+  c9< ERR ? unknown
+c8> SAY music =so^UjV=?Y mRMPru3.!> w=)-'T
+  c8< OK SAY music 8
+  c8< EVENT music 8 MSG xxxxxxxxxxxxxxxx =so^UjV=?Y mRMPru3.!> w=)-'T
+  c11< EVENT music 8 MSG xxxxxxxxxxxxxxxx =so^UjV=?Y mRMPru3.!> w=)-'T
+c9> PUT general x-y_z 0004697 |rand=4200009:4697
+  c8< EVENT general 6 FILE dave x-y_z 4697
+  c9< OK PUT general x-y_z
+  c9< EVENT general 6 FILE dave x-y_z 4697
+c12> SAY R_2 SOv. =/
+  c12< ERR SAY not_member
+c9> SAY general g 41v0@WS
+  c8< EVENT general 7 MSG dave g 41v0@WS
+  c9< OK SAY general 7
+  c9< EVENT general 7 MSG dave g 41v0@WS
+c12> PUT music notes.txt 21 |hex=853525af57c052262fadf70fdc54de501b33a96961
+  c12< ERR PUT not_member
+c13> NICK eve
+  c13< OK NICK
+c8> JOIN music
+  c8< ERR JOIN already_member
+c9> JOIN R_2
+  c9< OK JOIN R_2 0
+  c9< EVENT R_2 1 JOIN dave
+c5> SAY general Y8!?H <*
+  c5< ERR SAY not_member
+c8> SAY music ht_/mk/S*0 D(hX%1&`8] 8MkY # %]~"sp5wvB
+  c8< OK SAY music 9
+  c8< EVENT music 9 MSG xxxxxxxxxxxxxxxx ht_/mk/S*0 D(hX%1&`8] 8MkY # %]~"sp5wvB
+  c11< EVENT music 9 MSG xxxxxxxxxxxxxxxx ht_/mk/S*0 D(hX%1&`8] 8MkY # %]~"sp5wvB
+c13> SAY games ilX)Y( J%6b_" %1o1ts[}{m [m &S0HX
+  c13< ERR SAY not_member
+c8> SAY general Y -Eg8IV R NJ!_` Dr 4PI1: y4
+  c8< OK SAY general 8
+  c8< EVENT general 8 MSG xxxxxxxxxxxxxxxx Y -Eg8IV R NJ!_` Dr 4PI1: y4
+  c9< EVENT general 8 MSG xxxxxxxxxxxxxxxx Y -Eg8IV R NJ!_` Dr 4PI1: y4
+c12> NICK two words
+  c12< ERR NICK invalid
+c5> LEAVE r1
+  c5< ERR LEAVE not_member
+c11> JOIN
+  c11< ERR JOIN invalid
+c8> GET music notes.txt
+  c8< ERR GET no_such_file
+c9> PUT R_2 notes.txt 16 |hex=befae45af2b3b053842e910ec519536d
+  c9< OK PUT R_2 notes.txt
+  c9< EVENT R_2 2 FILE dave notes.txt 16
+c13> SAY lobby q<w;bCG:
+  c13< ERR SAY not_member
+c13> SAY zzzzzzzzzzzzzzzz 7M~% Y{na$?V)<; KM`n9iRJ.P H>+>M t%Eh
+  c13< ERR SAY not_member
+c13> SAY general 1ZXe{ yR\+C`&.8/ #Mv?)x m8qH\ x`Q>lCTCN
+  c13< ERR SAY not_member
+c12> SAY R_2 y#p`W^M0 t
+  c12< ERR SAY not_member
+c12> PUTT r f 3
+  c12< ERR ? unknown
+c8> SAY R_2 .ha5JA ]u! q'
+  c8< ERR SAY not_member
+c11> SAY music ^yc~a,
+  c8< EVENT music 10 MSG Grace_1 ^yc~a,
+  c11< OK SAY music 10
+  c11< EVENT music 10 MSG Grace_1 ^yc~a,
+c9> JOIN general
+  c9< ERR JOIN already_member
+c5> SAY games `rR!Tyv cDCqBc} vpU+>eW.G "g;g?n>cg 14 p(G8_tA
+  c5< ERR SAY not_member
+c13> JOIN lobby
+  c13< OK JOIN lobby 0
+  c13< EVENT lobby 1 JOIN eve
+c8> SAY lobby @z zH%zT=0Luf
+  c8< ERR SAY not_member
+c11> SAY music l$j G< 6LH7 m fLU 2omfbr QT4 IlVRxoZZ6I
+  c8< EVENT music 11 MSG Grace_1 l$j G< 6LH7 m fLU 2omfbr QT4 IlVRxoZZ6I
+  c11< OK SAY music 11
+  c11< EVENT music 11 MSG Grace_1 l$j G< 6LH7 m fLU 2omfbr QT4 IlVRxoZZ6I
+c11> PUT games data.bin 027 |hex=f7e05cc2b70e42f7f939d2e1172085a00672ad30dd7ff6b1c54c1b
+  c11< ERR PUT not_member
+c11> GET R_2 notes.txt
+  c11< ERR GET not_member
+c9> JOIN R_2
+  c9< ERR JOIN already_member
+c5> LEAVE R_2
+  c5< ERR LEAVE not_member
+c11> SAY music       Z0
+  c8< EVENT music 12 MSG Grace_1       Z0
+  c11< OK SAY music 12
+  c11< EVENT music 12 MSG Grace_1       Z0
+!kill 0
+  ~any-order
+  c8< RESET general
+  c8< RESET r1
+  c8< RESET music
+  c9< RESET general
+  c9< RESET R_2
+  c11< RESET music
+  c13< RESET lobby
+c12> TELL Grace_1 C Q)";8+?U om?CaRT. (%V_n v r+\0nG'z
+  c11< PRIV alice C Q)";8+?U om?CaRT. (%V_n v r+\0nG'z
+  c12< OK TELL
+c11> GET r1 a
+  c11< ERR GET not_member
+c11> JOIN games
+  c11< OK JOIN games 0
+  c11< EVENT games 1 JOIN Grace_1
+c11> LEAVE games
+  c11< OK LEAVE games
+  c11< EVENT games 2 LEAVE Grace_1
+c5> TELL Grace_1  w-{wqnX?; P#X1:-FJYR 5rr0: M_(O+(,Bz "+L` ~q=>w# -.P=oT)9{ /=1~&K2b%n
+  c5< OK TELL
+  c11< PRIV h  w-{wqnX?; P#X1:-FJYR 5rr0: M_(O+(,Bz "+L` ~q=>w# -.P=oT)9{ /=1~&K2b%n
+c9> GET r1 README
+  c9< ERR GET not_member
+c8> GET r1 x-y_z
+  c8< ERR GET not_member
+c12> JOIN general
+  c12< OK JOIN general 0
+  c12< EVENT general 1 JOIN alice
+c13> PUT games README 2405 |rand=4200010:2405
+  c13< ERR PUT not_member
+c11> SAY games G
+  c11< ERR SAY not_member
+c11> GET games ffffffffffffffffffffffffffffffff
+  c11< ERR GET not_member
+c12> TELL eve w`jxw$pW 2 )Hqu{ aQ7=t t
+  c12< OK TELL
+  c13< PRIV alice w`jxw$pW 2 )Hqu{ aQ7=t t
+c13> TELL Grace_1 =O Cx%i#u1*& lSCB?QQ LB"^8) o 5E<'"F
+  c11< PRIV eve =O Cx%i#u1*& lSCB?QQ LB"^8) o 5E<'"F
+  c13< OK TELL
+c5> SAY r1 $5!fL>yP$ mv &a,iA/,B` nA&_3<j d6+ eljgwG
+  c5< ERR SAY not_member
+c9> SAY R_2    ~p&a<\"
+  c9< ERR SAY not_member
+c5> SAY r1 lK4WY?d8u& rY*L M~< b()spf ]
+  c5< ERR SAY not_member
+c9> SAY games suxC'Gyox g(7<(jL/iG z\ !QTq/>EmK" yO 5Q'?N-{t [UO2vaOFC+
+  c9< ERR SAY not_member
+c8> PUT R_2 b.tar.gz 7 |hex=59298f47648627
+  c8< ERR PUT not_member
+c12> PUT zzzzzzzzzzzzzzzz README 35 |hex=f14cbbc8729444ed2ecbba057a5447e4515b4af7b71470f9762087bd771569b8c6f0e8
+  c12< ERR PUT not_member
+c13> SAY lobby {*[wW U}>j%GW %ZTS 9:a#r4vD $<
+  c13< ERR SAY not_member
+c12> PUT general notes.txt 31 |hex=f56b52d20b7c16415244144b1c55845ccf09912b6ee5f1f65770d2495d8755
+  c12< OK PUT general notes.txt
+  c12< EVENT general 2 FILE alice notes.txt 31
+c11> TELL Grace_1 z #`1t:mw8'
+  c11< OK TELL
+  c11< PRIV Grace_1 z #`1t:mw8'
+c5> JOIN lobby
+  c5< OK JOIN lobby 0
+  c5< EVENT lobby 1 JOIN h
+c5>  NICK a
+  c5< ERR ? unknown
+c12> SAY R_2 S}_]m2r 9DkK; 0Gya=a]%p aW>A-O0Un 2>{ H&2[U J`YA0()9wV )9GN]S=Yr
+  c12< ERR SAY not_member
+c11> GET general notes.txt
+  c11< ERR GET not_member
+c9> GET games notes.txt
+  c9< ERR GET not_member
+c8> SAY zzzzzzzzzzzzzzzz ;3liHCVk e\XZ'>%K+; w
+  c8< ERR SAY not_member
+c13> QUIT
+  ~any-order
+  c13< OK QUIT
+  c13<< EOF
+c8> JOIN lobby
+  c5< EVENT lobby 2 JOIN xxxxxxxxxxxxxxxx
+  c8< OK JOIN lobby 0
+  c8< EVENT lobby 2 JOIN xxxxxxxxxxxxxxxx
+c5> SAY lobby T/YZ}z% = l( \){SS C:y6Z
+  c5< OK SAY lobby 3
+  c5< EVENT lobby 3 MSG h T/YZ}z% = l( \){SS C:y6Z
+  c8< EVENT lobby 3 MSG h T/YZ}z% = l( \){SS C:y6Z
+c5> LEAVE lobby
+  c5< OK LEAVE lobby
+  c5< EVENT lobby 4 LEAVE h
+  c8< EVENT lobby 4 LEAVE h
+c12> GET general .hidden
+  c12< ERR GET invalid
+!kill 0
+  ~any-order
+  c8< RESET lobby
+  c12< RESET general
+c12> NICK h
+  c12< ERR NICK already_registered
+c5> SAY music 0T%&b_ FKlZ~ j(w8OT ]Ix`
+  c5< ERR SAY not_member
+c8> NICK dave
+  c8< ERR NICK already_registered
+c8> GET zzzzzzzzzzzzzzzz a
+  c8< ERR GET not_member
+c5> PUT a.b data.bin 40 |hex=a1fc8cfb5d8fcb71411bd8f410b1c959ea3deba104066bc233a6b9845f867989f1afbb5effd96bd6
+  c5< ERR PUT invalid
+c9> LEAVE lobby
+  c9< ERR LEAVE not_member
+c9> GET zzzzzzzzzzzzzzzz data.bin
+  c9< ERR GET not_member
+c8> LEAVE 
+  c8< ERR LEAVE invalid
+c12> TELL Grace_1 m-uhBG8
+  c11< PRIV alice m-uhBG8
+  c12< OK TELL
+c9> TELL eve
+  c9< ERR TELL invalid
+c9 close
+  ~any-order
+c5> SAY general gdY^knH"t >X DFK4, q^v e P87*I( r_*w};6, 3^..&NS9*D
+  c5< ERR SAY not_member
+c11> JOIN zzzzzzzzzzzzzzzz
+  c11< OK JOIN zzzzzzzzzzzzzzzz 0
+  c11< EVENT zzzzzzzzzzzzzzzz 1 JOIN Grace_1
+c12> TELL alice
+  c12< ERR TELL invalid
+c11> SAY music BR1N@V7_
+  c11< ERR SAY not_member
+c5> SAY lobby Wbp+F 4Fez6m% 8X`N u,f(%p
+  c5< ERR SAY not_member
+c8> !raw 16384
+  c8< ERR ? unknown
+c11> JOIN lobby
+  c11< OK JOIN lobby 0
+  c11< EVENT lobby 1 JOIN Grace_1
+c5> !raw 20000
+  ~any-order
+  c5<< EOF
+c8> SAY music h <t_&nq DO)<S4yc T\rGf!= )L*_!y[x SP7J;(ui^
+  c8< ERR SAY not_member
+c8> GET games b.tar.gz
+  c8< ERR GET not_member
+c12> GET music ffffffffffffffffffffffffffffffff
+  c12< ERR GET not_member
+c12> !raw 20000
+  ~any-order
+  c12<< EOF
+c11> GET lobby ffffffffffffffffffffffffffffffff
+  c11< ERR GET no_such_file
+c11> JOIN general
+  c11< OK JOIN general 0
+  c11< EVENT general 1 JOIN Grace_1
+c8> NICK dave
+  c8< ERR NICK already_registered
+c8> JOIN zzzzzzzzzzzzzzzz
+  c8< OK JOIN zzzzzzzzzzzzzzzz 0
+  c8< EVENT zzzzzzzzzzzzzzzz 2 JOIN xxxxxxxxxxxxxxxx
+  c11< EVENT zzzzzzzzzzzzzzzz 2 JOIN xxxxxxxxxxxxxxxx
+c11> JOIN rrrrrrrrrrrrrrrrr
+  c11< ERR JOIN invalid
+c8> LEAVE zzzzzzzzzzzzzzzz
+  c8< OK LEAVE zzzzzzzzzzzzzzzz
+  c8< EVENT zzzzzzzzzzzzzzzz 3 LEAVE xxxxxxxxxxxxxxxx
+  c11< EVENT zzzzzzzzzzzzzzzz 3 LEAVE xxxxxxxxxxxxxxxx
+c11> GET lobby README
+  c11< ERR GET no_such_file
+c8> GET music bad/x
+  c8< ERR GET invalid
+c8> TELL xxxxxxxxxxxxxxxx )1n.]T~6_ nvx(Z#R &;4
+  c8< OK TELL
+  c8< PRIV xxxxxxxxxxxxxxxx )1n.]T~6_ nvx(Z#R &;4
+c11> SAY general *BW(GU55Ya  K  c%rMaMCBOc  ($)]]
+  c11< OK SAY general 2
+  c11< EVENT general 2 MSG Grace_1 *BW(GU55Ya  K  c%rMaMCBOc  ($)]]
+c11> NICK dave
+  c11< ERR NICK already_registered
+c11> JOIN games
+  c11< OK JOIN games 0
+  c11< EVENT games 1 JOIN Grace_1
+c11> GET zzzzzzzzzzzzzzzz README
+  c11< ERR GET no_such_file
+c14 connect
+c11> JOIN zzzzzzzzzzzzzzzz
+  c11< ERR JOIN already_member
+c8> NICK dave
+  c8< ERR NICK already_registered
+c14> PUT general a 20 |hex=c31b9c15a34ca7714e19c9e42e71dd94c94b43ac
+  c14< ERR PUT not_registered
+c14> NICK bob
+  c14< OK NICK
+c11> GET lobby .hidden
+  c11< ERR GET invalid
+c11> SAY lobby P`]lo/0 USyPS;> N S'4 s4fDz`Vtko
+  c11< OK SAY lobby 2
+  c11< EVENT lobby 2 MSG Grace_1 P`]lo/0 USyPS;> N S'4 s4fDz`Vtko
+c11> JOIN general
+  c11< ERR JOIN already_member
+c11> SAY lobby 9"s-_/cW{ fGvhKz_"I 7 i ?I??Unc
+  c11< OK SAY lobby 3
+  c11< EVENT lobby 3 MSG Grace_1 9"s-_/cW{ fGvhKz_"I 7 i ?I??Unc
+c14> PUT r1 f 1e3
+  ~any-order
+  c14<< EOF
+c8> SAY R_2 F
+  c8< ERR SAY not_member
+c8> SAY games , Xd)JC RY? lW% ,`D1E]t2N:
+  c8< ERR SAY not_member
+c8> NICK eve
+  c8< ERR NICK already_registered
+c8> SAY zzzzzzzzzzzzzzzz i)&\px sdO00M .Jtynqxd
+  c8< ERR SAY not_member
+c8> TELL xxxxxxxxxxxxxxxx #:8 xX!8ru Ce0b 0C/zA w4 !-P6F2Zf:W Y'];&^ %
+  c8< OK TELL
+  c8< PRIV xxxxxxxxxxxxxxxx #:8 xX!8ru Ce0b 0C/zA w4 !-P6F2Zf:W Y'];&^ %
+c8> LEAVE
+  c8< ERR LEAVE invalid
+c8> SAY r1 v2L'g-%s <5l\#ox{ rY0P5dw6} 6lGP +pl
+  c8< ERR SAY not_member
+c11> PUT music data.bin 22 |hex=4c534a5b1ad69d9ee4935c3c4367018106eafeff02fc
+  c11< ERR PUT not_member
+c11> SAY zzzzzzzzzzzzzzzz ,)Agxsh>Se e/] MQlgn1wu~K ?-_;])w6{U l
+  c11< OK SAY zzzzzzzzzzzzzzzz 4
+  c11< EVENT zzzzzzzzzzzzzzzz 4 MSG Grace_1 ,)Agxsh>Se e/] MQlgn1wu~K ?-_;])w6{U l
+c11> GET games b.tar.gz
+  c11< ERR GET no_such_file
+c11> SAY lobby ],
+  c11< OK SAY lobby 4
+  c11< EVENT lobby 4 MSG Grace_1 ],
+c11> SAY lobby  '[@ ,@@x'D=Ly p 7 A' 0fQS).B
+  c11< OK SAY lobby 5
+  c11< EVENT lobby 5 MSG Grace_1  '[@ ,@@x'D=Ly p 7 A' 0fQS).B
+c11> LEAVE zzzzzzzzzzzzzzzz
+  c11< OK LEAVE zzzzzzzzzzzzzzzz
+  c11< EVENT zzzzzzzzzzzzzzzz 5 LEAVE Grace_1
+c11> PUT lobby data.bin 44 |hex=f5f21245f64febabecd31c99a1096aa9b5214c8f0fadc054c75f3b9da1108bd32cfe79bee79a6e9a5939bf13
+  c11< OK PUT lobby data.bin
+  c11< EVENT lobby 6 FILE Grace_1 data.bin 44
+c8> GET music x-y_z
+  c8< ERR GET not_member
+c11> PUT general data.bin 99791 |rand=4200011:99791
+  c11< OK PUT general data.bin
+  c11< EVENT general 3 FILE Grace_1 data.bin 99791
+c8> JOIN games
+  c8< OK JOIN games 0
+  c8< EVENT games 2 JOIN xxxxxxxxxxxxxxxx
+  c11< EVENT games 2 JOIN xxxxxxxxxxxxxxxx
+c11> LEAVE games
+  c8< EVENT games 3 LEAVE Grace_1
+  c11< OK LEAVE games
+  c11< EVENT games 3 LEAVE Grace_1
+c8> TELL xxxxxxxxxxxxxxxx J&O4/ It Job )$nA*S(OIs
+  c8< OK TELL
+  c8< PRIV xxxxxxxxxxxxxxxx J&O4/ It Job )$nA*S(OIs
+c11> TELL Grace_1 ~gnXgl2Y
+  c11< OK TELL
+  c11< PRIV Grace_1 ~gnXgl2Y
+c11> TELL xxxxxxxxxxxxxxxx [ql_7m6N 8DCs'HUY
+  c8< PRIV Grace_1 [ql_7m6N 8DCs'HUY
+  c11< OK TELL
+c11> LEAVE general
+  c11< OK LEAVE general
+  c11< EVENT general 4 LEAVE Grace_1
+c8> SAY games P) M& Z}0E"F(u XiRA-}33 R*-Ew?/j+] o};7P)m4 NZi
+  c8< OK SAY games 4
+  c8< EVENT games 4 MSG xxxxxxxxxxxxxxxx P) M& Z}0E"F(u XiRA-}33 R*-Ew?/j+] o};7P)m4 NZi
+c11> LEAVE lobby
+  c11< OK LEAVE lobby
+  c11< EVENT lobby 7 LEAVE Grace_1
+c8> GET games bad/x
+  c8< ERR GET invalid
+c11> SAY r1 +Sl{b'$ qLhV(ga ToKdE3_}Y +WZW3* ?w8r
+  c11< ERR SAY not_member
+c8> SAY general \!?
+  c8< ERR SAY not_member
+c11> NICK na.me
+  c11< ERR NICK invalid
+c11> PUT R_2 b.tar.gz 28 |hex=03ff7989d2bb1113f7bc39f628488fee282d7df1279f1baf05f0e8f0
+  c11< ERR PUT not_member
+c11> SAY a.b , {v]g?L"d !kq#j Gq'JJ bo:w}
+  c11< ERR SAY invalid
+c8> LEAVE r1
+  c8< ERR LEAVE not_member
+c8> GET R_2 x-y_z
+  c8< ERR GET not_member
+c8> SAY games v Z8M8&DW`
+  c8< OK SAY games 5
+  c8< EVENT games 5 MSG xxxxxxxxxxxxxxxx v Z8M8&DW`
+c8> SAY r1 &.
+  c8< ERR SAY not_member
+c11> SAY general    ~E~}y%R~ O(b i 0 ^n SC\KGyed lh;?B;.p=p
+  c11< ERR SAY not_member
+c8> 
+  c8< ERR ? unknown
+c11> PUT R_2 x-y_z 43 |hex=a58352258d1fc3c6aa1e84875be123fb66c95bfb3749dc6f36e2843411252480e409fe4c0013c7884da8c8
+  c11< ERR PUT not_member
+c11> LEAVE games
+  c11< ERR LEAVE not_member
+c8> JOIN zzzzzzzzzzzzzzzz
+  c8< OK JOIN zzzzzzzzzzzzzzzz 0
+  c8< EVENT zzzzzzzzzzzzzzzz 6 JOIN xxxxxxxxxxxxxxxx
+c11> SAY general &Rk6L< w(fX
+  c11< ERR SAY not_member
+c11> LEAVE R_2
+  c11< ERR LEAVE not_member
+c8> JOIN music
+  c8< OK JOIN music 0
+  c8< EVENT music 1 JOIN xxxxxxxxxxxxxxxx
+c11> LEAVE zzzzzzzzzzzzzzzz
+  c11< ERR LEAVE not_member
+c8> SAY music >/%6 t{Djes!>c
+  c8< OK SAY music 2
+  c8< EVENT music 2 MSG xxxxxxxxxxxxxxxx >/%6 t{Djes!>c
+c8> JOIN r1
+  c8< OK JOIN r1 0
+  c8< EVENT r1 1 JOIN xxxxxxxxxxxxxxxx
+c8> GET games a
+  c8< ERR GET no_such_file
+c8> JOIN r1
+  c8< ERR JOIN already_member
+c8> SAY general pJ 1v_ (v4F{f m,' uc!kaaw =>
+  c8< ERR SAY not_member
+c11> PUT games a 74862 |rand=4200012:74862
+  c11< ERR PUT not_member
+c8> PUT general notes.txt 35 |hex=70ed6a8d1b63394cf2fe5a51161bba916bde80abe816351a5a500ef83b2478e3a6d665
+  c8< ERR PUT not_member
+c8> SAY r1 j8{! 3 B'6 XVr \y,TIzQq - hJro761vRC
+  c8< OK SAY r1 2
+  c8< EVENT r1 2 MSG xxxxxxxxxxxxxxxx j8{! 3 B'6 XVr \y,TIzQq - hJro761vRC
+c8> TELL xxxxxxxxxxxxxxxx }87J 2 FP3{ }t]a ff8#e2^ 9_m5@Ek b-0BqTLE< c9
+  c8< OK TELL
+  c8< PRIV xxxxxxxxxxxxxxxx }87J 2 FP3{ }t]a ff8#e2^ 9_m5@Ek b-0BqTLE< c9
+c8> PUT zzzzzzzzzzzzzzzz f 1e3
+  ~any-order
+  c8<< EOF
+c11> PUT general data.bin 19 |hex=da8a6a29ab1cba1a38c4bbee14bbbb59226846
+  c11< ERR PUT not_member
+c11> PUT zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff 2674 |rand=4200013:2674
+  c11< ERR PUT not_member
+c11> JOIN lobby
+  c11< OK JOIN lobby 0
+  c11< EVENT lobby 8 JOIN Grace_1
+c11> LEAVE lobby
+  c11< OK LEAVE lobby
+  c11< EVENT lobby 9 LEAVE Grace_1
+c11> JOIN r1
+  c11< OK JOIN r1 0
+  c11< EVENT r1 4 JOIN Grace_1
+c11> SAY r1 ,cL1`*q8S 4<cLyic %<Q0 R><P!}/_^(
+  c11< OK SAY r1 5
+  c11< EVENT r1 5 MSG Grace_1 ,cL1`*q8S 4<cLyic %<Q0 R><P!}/_^(
+c11> GET r1 README
+  c11< ERR GET no_such_file
+c11> JOIN music
+  c11< OK JOIN music 0
+  c11< EVENT music 4 JOIN Grace_1
+c11> GET r1 b.tar.gz
+  c11< ERR GET no_such_file
+c11> SAY music    )=e/ SsV5*u MpdZ@s6Ot
+  c11< OK SAY music 5
+  c11< EVENT music 5 MSG Grace_1    )=e/ SsV5*u MpdZ@s6Ot
+c11> LEAVE r1
+  c11< OK LEAVE r1
+  c11< EVENT r1 6 LEAVE Grace_1
+c11> SAY music oNdZ"C5Tl h:<y{^ Jzck
+  c11< OK SAY music 6
+  c11< EVENT music 6 MSG Grace_1 oNdZ"C5Tl h:<y{^ Jzck
+c11> SAY music s+2VXVb SSN5) B4 4Ku21r} lsAM8^Qi}W a0
+  c11< OK SAY music 7
+  c11< EVENT music 7 MSG Grace_1 s+2VXVb SSN5) B4 4Ku21r} lsAM8^Qi}W a0
+c11> SAY R_2 M@)7CdatHM p>/K1w!- dpJ@ ;U 9[3H,`8-pV
+  c11< ERR SAY not_member
+c11> JOIN games
+  c11< OK JOIN games 0
+  c11< EVENT games 7 JOIN Grace_1
+c11> SAY games .j$y,xm;v PO`MI`_-U &{ sbr%KV 0RunBt#C
+  c11< OK SAY games 8
+  c11< EVENT games 8 MSG Grace_1 .j$y,xm;v PO`MI`_-U &{ sbr%KV 0RunBt#C
+c11> SAY music N-Ur4; Rw=MdpCq- -DN Aqk -ojc93f ne?$ h8pGfiM/bm :A
+  c11< OK SAY music 8
+  c11< EVENT music 8 MSG Grace_1 N-Ur4; Rw=MdpCq- -DN Aqk -ojc93f ne?$ h8pGfiM/bm :A
+c15 connect
+c15> PUT games a 11 |hex=b4527b2232076f62905702
+  c15< ERR PUT not_registered
+c11> QUIT
+  ~any-order
+  c11< OK QUIT
+  c11<< EOF
+c15> NICK h
+  c15< OK NICK
+c15> SAY R_2 oOp7o%r U=K)\fkP oXK6;N`4 (0L2
+  c15< ERR SAY not_member
+c15> JOIN R_2
+  c15< OK JOIN R_2 0
+  c15< EVENT R_2 1 JOIN h
+c15> JOIN R_2
+  c15< ERR JOIN already_member
+c15> JOIN r1
+  c15< OK JOIN r1 0
+  c15< EVENT r1 7 JOIN h
+c15> JOIN games
+  c15< OK JOIN games 0
+  c15< EVENT games 10 JOIN h
+c15> GET r1 .hidden
+  c15< ERR GET invalid
+c15> SAY R_2 G! D,rdmgi@
+  c15< OK SAY R_2 2
+  c15< EVENT R_2 2 MSG h G! D,rdmgi@
+c15> JOIN general
+  c15< OK JOIN general 0
+  c15< EVENT general 5 JOIN h
+c15> GET general data.bin
+  c15< DATA general data.bin size=99791 md5=b0d501e8a2059a58698379ebaf343689
+  c15< OK GET general data.bin
+!kill 0
+  ~any-order
+  c15< RESET general
+  c15< RESET games
+  c15< RESET r1
+  c15< RESET R_2
+c15> SAY R_2 w
+  c15< ERR SAY not_member
+c15> SAY R_2 ~!?(`*]88) #hY
+  c15< ERR SAY not_member
+c15> SAY bad! {d,RWm ST0Sh?F E<N} -i oRvc& e6?2[$
+  c15< ERR SAY invalid
+c15> SAY lobby -~ R@#/ v'MU3z .j&BKHgM ZC"l+{m}RI [^ 2ASj>M#M ?*Oz1ZG
+  c15< ERR SAY not_member
+c15> PUT music data.bin 30 |hex=89de1e66baec4b7b4d99ded2a32068d38892528378cf7a3a4c620e7d9eed
+  c15< ERR PUT not_member
+c15> SAY general w<f\!chkO Mi0U/?lY\r o]#p /{^G@lE;p Q{XE2B
+  c15< ERR SAY not_member
+c15> NICK alice
+  c15< ERR NICK already_registered
+c15> PUT lobby b.tar.gz 1236 |rand=4200014:1236
+  c15< ERR PUT not_member
+c15> PUT general notes.txt 43 |hex=7a81c49eb93e79e2c604c9829a2e78986b52e0a2d0118c29fbf1d3aad833528521b4d7a7e80e1a5ee34501
+  c15< ERR PUT not_member
+c15> JOIN zzzzzzzzzzzzzzzz
+  c15< OK JOIN zzzzzzzzzzzzzzzz 0
+  c15< EVENT zzzzzzzzzzzzzzzz 1 JOIN h
+c15> GET zzzzzzzzzzzzzzzz b.tar.gz
+  c15< ERR GET no_such_file
+c15> GET zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff
+  c15< ERR GET no_such_file
+c15 close
+  ~any-order
+c16 connect
+c16> NICK xxxxxxxxxxxxxxxx
+  c16< OK NICK
+c16> PUTT r f 3
+  c16< ERR ? unknown
+c16> JOIN lobby
+  c16< OK JOIN lobby 0
+  c16< EVENT lobby 1 JOIN xxxxxxxxxxxxxxxx
+c16> JOIN general
+  c16< OK JOIN general 0
+  c16< EVENT general 1 JOIN xxxxxxxxxxxxxxxx
+c16> GET lobby x-y_z
+  c16< ERR GET no_such_file
+c16> SAY lobby BK~y1x0sdL E"5FV `<6kb8rP-Y +X=2
+  c16< OK SAY lobby 2
+  c16< EVENT lobby 2 MSG xxxxxxxxxxxxxxxx BK~y1x0sdL E"5FV `<6kb8rP-Y +X=2
+c17 connect
+c16> LEAVE
+  c16< ERR LEAVE invalid
+c17> NICK frank
+  c17< OK NICK
+c16> TELL frank lO= 3sHoOfq@J 3KH'H% 3vO!t) gytgDxe8 u=73o f4T=)!6@ \s
+  c16< OK TELL
+  c17< PRIV xxxxxxxxxxxxxxxx lO= 3sHoOfq@J 3KH'H% 3vO!t) gytgDxe8 u=73o f4T=)!6@ \s
+c16> GET games x-y_z
+  c16< ERR GET not_member
+c16> TELL frank ~mQdK``p V}nPtdk =?96,I;? Q
+  c16< OK TELL
+  c17< PRIV xxxxxxxxxxxxxxxx ~mQdK``p V}nPtdk =?96,I;? Q
+c16> SAY general (:
+  c16< OK SAY general 2
+  c16< EVENT general 2 MSG xxxxxxxxxxxxxxxx (:
+c17> JOIN music
+  c17< OK JOIN music 0
+  c17< EVENT music 1 JOIN frank
+c16> JOIN R_2
+  c16< OK JOIN R_2 0
+  c16< EVENT R_2 1 JOIN xxxxxxxxxxxxxxxx
+c16> SAY general  X8I[;2l2 'x3,2l $ 7~C<`+ @^, kL73k9Mtq F%2L[ (
+  c16< OK SAY general 3
+  c16< EVENT general 3 MSG xxxxxxxxxxxxxxxx  X8I[;2l2 'x3,2l $ 7~C<`+ @^, kL73k9Mtq F%2L[ (
+c17> PUT music data.bin 8 |hex=ec5b5dc9172ad598
+  c17< OK PUT music data.bin
+  c17< EVENT music 2 FILE frank data.bin 8
+c17> PUT r1 f 3 x
+  c17< ERR PUT invalid
+c16> PUT general README 20 |hex=b8ca9a2c404507613908600d6bf64a7bdf612c9a
+  c16< OK PUT general README
+  c16< EVENT general 4 FILE xxxxxxxxxxxxxxxx README 20
+c16> JOIN R_2 R_2
+  c16< ERR JOIN invalid
+c16> SAY r1 LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+  c16< ERR SAY not_member
+c17> GET lobby README
+  c17< ERR GET not_member
+c18 connect
+c18> NICK h
+  c18< OK NICK
+c16> TELL frank 8o@"<S5 cuK\y8S D#C}`R:+ qL\+X1~> 8u"AK-
+  c16< OK TELL
+  c17< PRIV xxxxxxxxxxxxxxxx 8o@"<S5 cuK\y8S D#C}`R:+ qL\+X1~> 8u"AK-
+c18> LEAVE R_2
+  c18< ERR LEAVE not_member
+c16> SAY general #ei 3o"Dp) !HRT
+  c16< OK SAY general 5
+  c16< EVENT general 5 MSG xxxxxxxxxxxxxxxx #ei 3o"Dp) !HRT
+c16> GET general README
+  c16< DATA general README size=20 md5=92c06863ab30d4f6270acd3fe41ac16b
+  c16< OK GET general README
+c16> !raw 16383
+  c16< ERR ? unknown
+c16> LEAVE lobby
+  c16< OK LEAVE lobby
+  c16< EVENT lobby 3 LEAVE xxxxxxxxxxxxxxxx
+c16> PUT R_2 ffffffffffffffffffffffffffffffff 9 |hex=3e67e0d4037df2ae92
+  c16< OK PUT R_2 ffffffffffffffffffffffffffffffff
+  c16< EVENT R_2 2 FILE xxxxxxxxxxxxxxxx ffffffffffffffffffffffffffffffff 9
+c17> SAY music r200 %`Ud4sb+ ikROZv3hY ? ]h, L1Z`_(M\O bJ^'s_
+  c17< OK SAY music 3
+  c17< EVENT music 3 MSG frank r200 %`Ud4sb+ ikROZv3hY ? ]h, L1Z`_(M\O bJ^'s_
+!shutdown
+  c16< BYE
+  c16<< EOF
+  c17< BYE
+  c17<< EOF
+  c18< BYE
+  c18<< EOF
+  exit 0
+  disk R_2/ffffffffffffffffffffffffffffffff size=9 md5=34719aa22b6f7ae23ace96f66f478659
+  disk general/README size=20 md5=92c06863ab30d4f6270acd3fe41ac16b
+  disk music/data.bin size=8 md5=404df41c14bacb563121a395b0638740

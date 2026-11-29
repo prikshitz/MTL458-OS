@@ -1,0 +1,38 @@
+# 16384-byte line (with newline) is allowed, 16385 disconnects; QUIT; name freed; TELL to self
+# config: -w 1 -t 1 -q 1 -o 1048576
+c1 connect
+c2 connect
+c1> NICK longline
+  c1< OK NICK
+c2> NICK watcher
+  c2< OK NICK
+c1> JOIN r
+  c1< OK JOIN r 0
+  c1< EVENT r 1 JOIN longline
+c2> JOIN r
+  c1< EVENT r 2 JOIN watcher
+  c2< OK JOIN r 0
+  c2< EVENT r 2 JOIN watcher
+c1> !raw 16384
+  c1< ERR ? unknown
+c1> !raw 16385
+  c1<< EOF
+  c2< EVENT r 3 LEAVE longline
+c3 connect
+c3> NICK longline
+  c3< OK NICK
+c3> TELL longline note to self
+  c3< OK TELL
+  c3< PRIV longline note to self
+c3> TELL watcher hi watcher
+  c2< PRIV longline hi watcher
+  c3< OK TELL
+c2> QUIT
+  c2< OK QUIT
+  c2<< EOF
+c3> TELL watcher gone?
+  c3< ERR TELL no_such_user
+!shutdown
+  c3< BYE
+  c3<< EOF
+  exit 0

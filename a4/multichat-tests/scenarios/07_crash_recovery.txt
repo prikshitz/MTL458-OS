@@ -1,0 +1,54 @@
+# Worker crash: RESET only for that worker's rooms, files deleted, numbering restarts, other rooms untouched
+# config: -w 2 -t 2 -q 4 -o 1048576
+c1 connect
+c2 connect
+c1> NICK a
+  c1< OK NICK
+c2> NICK b
+  c2< OK NICK
+c1> JOIN w0room
+  c1< OK JOIN w0room 0
+  c1< EVENT w0room 1 JOIN a
+c2> JOIN w1room
+  c2< OK JOIN w1room 1
+  c2< EVENT w1room 1 JOIN b
+c2> JOIN w0room
+  c1< EVENT w0room 2 JOIN b
+  c2< OK JOIN w0room 0
+  c2< EVENT w0room 2 JOIN b
+c1> PUT w0room keep.txt 2 |hex=6869
+  c1< OK PUT w0room keep.txt
+  c1< EVENT w0room 3 FILE a keep.txt 2
+  c2< EVENT w0room 3 FILE a keep.txt 2
+c2> PUT w1room other.txt 2 |hex=6f6b
+  c2< OK PUT w1room other.txt
+  c2< EVENT w1room 2 FILE b other.txt 2
+!kill 0
+  ~any-order
+  c1< RESET w0room
+  c2< RESET w0room
+c1> SAY w0room anyone?
+  c1< ERR SAY not_member
+c1> JOIN w0room
+  c1< OK JOIN w0room 0
+  c1< EVENT w0room 1 JOIN a
+c1> GET w0room keep.txt
+  c1< ERR GET no_such_file
+c2> SAY w1room unaffected
+  c2< OK SAY w1room 3
+  c2< EVENT w1room 3 MSG b unaffected
+!kill 1
+  c2< RESET w1room
+!kill 1
+c2> JOIN w1room
+  c2< OK JOIN w1room 1
+  c2< EVENT w1room 1 JOIN b
+c1> JOIN brandnew
+  c1< OK JOIN brandnew 0
+  c1< EVENT brandnew 1 JOIN a
+!shutdown
+  c1< BYE
+  c1<< EOF
+  c2< BYE
+  c2<< EOF
+  exit 0

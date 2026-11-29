@@ -1,0 +1,397 @@
+# random scenario, seed 28, 150 steps
+# config: -w 1 -t 2 -q 64 -o 1048576 -s 2
+c1 connect
+c1> NICK Grace_1
+  c1< OK NICK
+c1> SAY music 0 im1O w#% 'D~5q
+  c1< ERR SAY not_member
+c1> TELL eve zVi 2 VuWGX#?/ DwN y-&1dCzhPT n@t@%A* [2u/1F7L
+  c1< ERR TELL no_such_user
+c1> SAY games U~UkCZz)
+  c1< ERR SAY not_member
+c1> JOIN music
+  c1< OK JOIN music 0
+  c1< EVENT music 1 JOIN Grace_1
+c1> LEAVE music
+  c1< OK LEAVE music
+  c1< EVENT music 2 LEAVE Grace_1
+c1> SAY games R]]%V^lQm LY7rlZF r 9,zc~
+  c1< ERR SAY not_member
+c2 connect
+c3 connect
+c2> NICK eve
+  c2< OK NICK
+c2> SAY zzzzzzzzzzzzzzzz ydQ$opVji: [u*G Z.@%xCTX GAXeJ@$CVO J{V$t Oe(P_C?
+  c2< ERR SAY not_member
+c3> NICK h
+  c3< OK NICK
+c4 connect
+c1> JOIN r1
+  c1< OK JOIN r1 0
+  c1< EVENT r1 1 JOIN Grace_1
+c3> SAY R_2 5L `^E6,x H"Wj#28W
+  c3< ERR SAY not_member
+c1> SAY music h>M; $uE! 2P<[:Ei
+  c1< ERR SAY not_member
+c3> SAY r1 E 8,DgF s
+  c3< ERR SAY not_member
+c1> !raw 16384
+  c1< ERR ? unknown
+c1> SAY a.b H[_%H
+  c1< ERR SAY invalid
+c3> GET R_2 b.tar.gz
+  c3< ERR GET not_member
+c1> SAY r1 *va5Myb )SAQX&M BnO"O*
+  c1< OK SAY r1 2
+  c1< EVENT r1 2 MSG Grace_1 *va5Myb )SAQX&M BnO"O*
+c1> PUT games README 170430 |rand=2800001:170430
+  c1< ERR PUT not_member
+c3> PUT R_2 ffffffffffffffffffffffffffffffff 8 |hex=2fc137b040c0ae13
+  c3< ERR PUT not_member
+c1> GET r1 a
+  c1< ERR GET no_such_file
+c2> PUT R_2 ffffffffffffffffffffffffffffffff 22 |hex=4d87496c8dd54d0666823ca88b1d9092372d3f624307
+  c2< ERR PUT not_member
+!kill 0
+  ~any-order
+  c1< RESET r1
+c4> NICK two words
+  c4< ERR NICK invalid
+c3> JOIN lobby
+  c3< OK JOIN lobby 0
+  c3< EVENT lobby 1 JOIN h
+c1> JOIN bad!
+  c1< ERR JOIN invalid
+c1> JOIN general
+  c1< OK JOIN general 0
+  c1< EVENT general 1 JOIN Grace_1
+c2> TELL Grace_1 TC
+  c1< PRIV eve TC
+  c2< OK TELL
+c4> NICK eve
+  c4< ERR NICK taken
+c2> SAY zzzzzzzzzzzzzzzz Gsxg]L Us Dx5p Ta.? JML
+  c2< ERR SAY not_member
+c3> LEAVE lobby
+  c3< OK LEAVE lobby
+  c3< EVENT lobby 2 LEAVE h
+c3> JOIN music
+  c3< OK JOIN music 0
+  c3< EVENT music 1 JOIN h
+c3> JOIN R_2
+  c3< OK JOIN R_2 0
+  c3< EVENT R_2 1 JOIN h
+!kill 0
+  ~any-order
+  c1< RESET general
+  c3< RESET music
+  c3< RESET R_2
+c3> JOIN music
+  c3< OK JOIN music 0
+  c3< EVENT music 1 JOIN h
+c1> PUT R_2 README 79405 |rand=2800002:79405
+  c1< ERR PUT not_member
+c4> GET general a
+  c4< ERR GET not_registered
+c1> GET r1 bad/x
+  c1< ERR GET invalid
+c4> NICK h
+  c4< ERR NICK taken
+c2> PUT r1 a 25 |hex=69186992ea6970859939c2a69d42cbe8af5933b0688cfc1283
+  c2< ERR PUT not_member
+c2> SAY zzzzzzzzzzzzzzzz bL7#dQ 4xwPz47 1u(TU
+  c2< ERR SAY not_member
+c1> SAY r1 76kq(%K/ o_;>9 ??4wR g@I* It a;FF!>3w
+  c1< ERR SAY not_member
+c1> LEAVE general
+  c1< ERR LEAVE not_member
+c2> JOIN general
+  c2< OK JOIN general 0
+  c2< EVENT general 1 JOIN eve
+c4> GET general a
+  c4< ERR GET not_registered
+c3> PUT zzzzzzzzzzzzzzzz notes.txt 3082 |rand=2800003:3082
+  c3< ERR PUT not_member
+c2> JOIN general
+  c2< ERR JOIN already_member
+c2> SAY general 0p8l *r% S<Gumd 8mb
+  c2< OK SAY general 2
+  c2< EVENT general 2 MSG eve 0p8l *r% S<Gumd 8mb
+c4> NICK bad!
+  c4< ERR NICK invalid
+c4> NICK alice
+  c4< OK NICK
+c2> PUT music x-y_z 19 |hex=761fa28535e65e72ff1a05cf1b9f8fcdb641ef
+  c2< ERR PUT not_member
+c4> nick alice
+  c4< ERR ? unknown
+c2> SAY general X=x }LNQ#F*P< _`Bg#SuT >J5 9D >c
+  c2< OK SAY general 3
+  c2< EVENT general 3 MSG eve X=x }LNQ#F*P< _`Bg#SuT >J5 9D >c
+c4> SAY general 3{^ oI743)Q)PA G87+ ]$A ]u{T8> ES$f:(?.&A
+  c4< ERR SAY not_member
+c4> JOIN music
+  c3< EVENT music 2 JOIN alice
+  c4< OK JOIN music 0
+  c4< EVENT music 2 JOIN alice
+c2> JOIN general
+  c2< ERR JOIN already_member
+c2> GET general b.tar.gz
+  c2< ERR GET no_such_file
+c3> PUTT r f 3
+  c3< ERR ? unknown
+c2> QUIT
+  ~any-order
+  c2< OK QUIT
+  c2<< EOF
+c1> SAY lobby 9t!pum SoP$7 #z36 d?~w>:px@
+  c1< ERR SAY not_member
+c4> PUT music a 4869 |rand=2800004:4869
+  c3< EVENT music 3 FILE alice a 4869
+  c4< OK PUT music a
+  c4< EVENT music 3 FILE alice a 4869
+c3> JOIN zzzzzzzzzzzzzzzz
+  c3< OK JOIN zzzzzzzzzzzzzzzz 0
+  c3< EVENT zzzzzzzzzzzzzzzz 1 JOIN h
+c5 connect
+c5> NICK xxxxxxxxxxxxxxxxx
+  c5< ERR NICK invalid
+c5> NICK dave
+  c5< OK NICK
+c4> say general hi
+  c4< ERR ? unknown
+c4> GET zzzzzzzzzzzzzzzz .hidden
+  c4< ERR GET invalid
+c5> SAY a.b &(a;R`? 7DZ61 >9R 3VP/;{Tpt( _z4P} JGPh^
+  c5< ERR SAY invalid
+c1> SAY zzzzzzzzzzzzzzzz ]_K];{^E, ^~SQH:j(yQ "e?*E+! s`3;G AJjSqa}KtS ,d0fH+c$ -_;;ijJa) XPd~+U
+  c1< ERR SAY not_member
+c5> PUT music x-y_z 29 |hex=99b3bd54d8a72065068d8ea6cf4e4a6731643853f3bb5e661cfdb9fac2
+  c5< ERR PUT not_member
+c3> GET zzzzzzzzzzzzzzzz ffffffffffffffffffffffffffffffff
+  c3< ERR GET no_such_file
+c5> SAY zzzzzzzzzzzzzzzz ! sp
+  c5< ERR SAY not_member
+c3> JOIN music
+  c3< ERR JOIN already_member
+c1> SAY R_2 }qe.m?v7H BLL KES{{ 8Ko^R9[u
+  c1< ERR SAY not_member
+c1> TELL bad! D<o0 =+Sd
+  c1< ERR TELL invalid
+c1> JOIN music
+  c1< OK JOIN music 0
+  c1< EVENT music 4 JOIN Grace_1
+  c3< EVENT music 4 JOIN Grace_1
+  c4< EVENT music 4 JOIN Grace_1
+c4> SAY music c 09 6
+  c1< EVENT music 5 MSG alice c 09 6
+  c3< EVENT music 5 MSG alice c 09 6
+  c4< OK SAY music 5
+  c4< EVENT music 5 MSG alice c 09 6
+c3> TELL dave
+  c3< ERR TELL invalid
+c5> PUT r1 f abc
+  ~any-order
+  c5<< EOF
+!kill 0
+  ~any-order
+  c1< RESET music
+  c3< RESET music
+  c3< RESET zzzzzzzzzzzzzzzz
+  c4< RESET music
+c4> PUT games b.tar.gz 3735 |rand=2800005:3735
+  c4< ERR PUT not_member
+c1> PUT bad! notes.txt 790 |rand=2800006:790
+  c1< ERR PUT invalid
+c1> JOIN general
+  c1< OK JOIN general 0
+  c1< EVENT general 1 JOIN Grace_1
+c4> JOIN lobby
+  c4< OK JOIN lobby 0
+  c4< EVENT lobby 1 JOIN alice
+c3> PUT general x-y_z 45 |hex=cbe31dcee7368c82824eaa9d11b67dc68bd1c090963e84fdc486266a2702959ff4f4d0326fdabc6a7436c4f908
+  c3< ERR PUT not_member
+c3 close
+  ~any-order
+c6 connect
+c6> SAY general hi
+  c6< ERR SAY not_registered
+c4> PUT general a
+  c4< ERR PUT invalid
+c1> SAY general A drwASpF ~",)k H7DuU[~+* &!>W8
+  c1< OK SAY general 2
+  c1< EVENT general 2 MSG Grace_1 A drwASpF ~",)k H7DuU[~+* &!>W8
+c7 connect
+c6> NICK bob
+  c6< OK NICK
+c4> JOIN music
+  c4< OK JOIN music 0
+  c4< EVENT music 1 JOIN alice
+c6> JOIN music
+  c4< EVENT music 2 JOIN bob
+  c6< OK JOIN music 0
+  c6< EVENT music 2 JOIN bob
+c4> PUT music a 9 |hex=089c807f56255d47f2
+  c4< OK PUT music a
+  c4< EVENT music 3 FILE alice a 9
+  c6< EVENT music 3 FILE alice a 9
+c1> SAY zzzzzzzzzzzzzzzz b
+  c1< ERR SAY not_member
+c4> TELL bob H4l+DJ<f
+  c4< OK TELL
+  c6< PRIV alice H4l+DJ<f
+c6> TELL bob )So gya~8Yu3:
+  c6< OK TELL
+  c6< PRIV bob )So gya~8Yu3:
+c6> SAY music X7pwlVDx( \/d* }Tr;'k_8 >k}0
+  c4< EVENT music 4 MSG bob X7pwlVDx( \/d* }Tr;'k_8 >k}0
+  c6< OK SAY music 4
+  c6< EVENT music 4 MSG bob X7pwlVDx( \/d* }Tr;'k_8 >k}0
+c6> SAY music d[*Wdh EZn + Z -GQgD\ cHzz*3WR /.nT77C
+  c4< EVENT music 5 MSG bob d[*Wdh EZn + Z -GQgD\ cHzz*3WR /.nT77C
+  c6< OK SAY music 5
+  c6< EVENT music 5 MSG bob d[*Wdh EZn + Z -GQgD\ cHzz*3WR /.nT77C
+c1> NICK h
+  c1< ERR NICK already_registered
+c1> GET games b.tar.gz
+  c1< ERR GET not_member
+c6> SAY r1 "< Zbow b^w_:WgoI? %>y }i*B%./HvV %
+  c6< ERR SAY not_member
+c1> PUT general data.bin 00010 |hex=f9fb25c0a11b2341f97c
+  c1< OK PUT general data.bin
+  c1< EVENT general 3 FILE Grace_1 data.bin 10
+c8 connect
+c4> GET music a
+  c4< DATA music a size=9 md5=62018a730395294304bf8497307a5efb
+  c4< OK GET music a
+c4> SAY r1 ~a:3B/5/0Z
+  c4< ERR SAY not_member
+c9 connect
+c6> LEAVE music
+  c4< EVENT music 6 LEAVE bob
+  c6< OK LEAVE music
+  c6< EVENT music 6 LEAVE bob
+c4> SAY lobby ,/D 56` 13bo75 dpU jOk^bMSD_B 3
+  c4< OK SAY lobby 2
+  c4< EVENT lobby 2 MSG alice ,/D 56` 13bo75 dpU jOk^bMSD_B 3
+c7> NICK na.me
+  c7< ERR NICK invalid
+c7> NICK dave
+  c7< OK NICK
+c8> NICK carol
+  c8< OK NICK
+c7> SAY zzzzzzzzzzzzzzzz Dg;Y~?2%Y Tz
+  c7< ERR SAY not_member
+c4> NICK eve
+  c4< ERR NICK already_registered
+c4> JOIN general
+  c1< EVENT general 4 JOIN alice
+  c4< OK JOIN general 0
+  c4< EVENT general 4 JOIN alice
+c4> SAY general 0ej* [UsH=ufXu s<gf
+  c1< EVENT general 5 MSG alice 0ej* [UsH=ufXu s<gf
+  c4< OK SAY general 5
+  c4< EVENT general 5 MSG alice 0ej* [UsH=ufXu s<gf
+c4> TELL carol Qy9?q
+  c4< OK TELL
+  c8< PRIV alice Qy9?q
+c7> PUT zzzzzzzzzzzzzzzz x-y_z 0
+  c7< ERR PUT not_member
+c4> PUT general x-y_z 29 |hex=5a19fab3f191e2a4b918d4bea663bc18587f4d5cd424ab8d9a0d57b822
+  c1< EVENT general 6 FILE alice x-y_z 29
+  c4< OK PUT general x-y_z
+  c4< EVENT general 6 FILE alice x-y_z 29
+c8> SAY zzzzzzzzzzzzzzzz G@90J YI=e k'LxW IIOb HuTt-[ b mp"`V
+  c8< ERR SAY not_member
+c4> JOIN music
+  c4< ERR JOIN already_member
+c8> SAY bad! <C/' >`ce f'c3.6V ,W n~[Dc+ 7]! 'dm
+  c8< ERR SAY invalid
+c9> NICK frank
+  c9< OK NICK
+c8> SAY music 6
+  c8< ERR SAY not_member
+c6> PUT lobby README 11 |hex=1559a59546115ac6dad98e
+  c6< ERR PUT not_member
+c4> PUT bad! a 26 |hex=a6569056aabbd8350557e7a3104cee8dda23015b23a7a5b63053
+  c4< ERR PUT invalid
+c7> SAY lobby :03) k'\zV '/9D3 _~o~w4L =Y@q6hc*R Lj ://Jz3V a<{z\K
+  c7< ERR SAY not_member
+c6> GET music a
+  c6< ERR GET not_member
+c9> JOIN music
+  c4< EVENT music 7 JOIN frank
+  c9< OK JOIN music 0
+  c9< EVENT music 7 JOIN frank
+c4> SAY general +NEkqRj*W Z &P2E*r$ 'w[4z_ ) 9j6aF)Lu* o;R=HAs.Z I
+  c1< EVENT general 7 MSG alice +NEkqRj*W Z &P2E*r$ 'w[4z_ ) 9j6aF)Lu* o;R=HAs.Z I
+  c4< OK SAY general 7
+  c4< EVENT general 7 MSG alice +NEkqRj*W Z &P2E*r$ 'w[4z_ ) 9j6aF)Lu* o;R=HAs.Z I
+c6> JOIN r1
+  c6< OK JOIN r1 0
+  c6< EVENT r1 1 JOIN bob
+c8> PUT music a 20 |hex=dbc3ecbad964ffdb44072d0b9ab7abd1cf944ca4
+  c8< ERR PUT not_member
+c9> SAY music }SY"1fi@`1 giPM( =b
+  c4< EVENT music 8 MSG frank }SY"1fi@`1 giPM( =b
+  c9< OK SAY music 8
+  c9< EVENT music 8 MSG frank }SY"1fi@`1 giPM( =b
+c6> JOIN r1
+  c6< ERR JOIN already_member
+c6> LEAVE r1
+  c6< OK LEAVE r1
+  c6< EVENT r1 2 LEAVE bob
+c7> JOIN general
+  c1< EVENT general 8 JOIN dave
+  c4< EVENT general 8 JOIN dave
+  c7< OK JOIN general 0
+  c7< EVENT general 8 JOIN dave
+c8> JOIN r1
+  c8< OK JOIN r1 0
+  c8< EVENT r1 3 JOIN carol
+c4> SAY music TSJROlQJO
+  c4< OK SAY music 9
+  c4< EVENT music 9 MSG alice TSJROlQJO
+  c9< EVENT music 9 MSG alice TSJROlQJO
+c1> GET general data.bin
+  c1< DATA general data.bin size=10 md5=1315ba54d21233132094998faf95cc00
+  c1< OK GET general data.bin
+c6> SAY zzzzzzzzzzzzzzzz $w{gzY`X lMx!Ot96 23f CCe}VAS% =TVCU k1q-2z# %<
+  c6< ERR SAY not_member
+c8> JOIN general
+  c1< EVENT general 9 JOIN carol
+  c4< EVENT general 9 JOIN carol
+  c7< EVENT general 9 JOIN carol
+  c8< OK JOIN general 0
+  c8< EVENT general 9 JOIN carol
+!kill 0
+  ~any-order
+  c1< RESET general
+  c4< RESET music
+  c4< RESET lobby
+  c4< RESET general
+  c7< RESET general
+  c8< RESET r1
+  c8< RESET general
+  c9< RESET music
+c8> SAY music whoNA\ V^><uy9&
+  c8< ERR SAY not_member
+c4> TELL carol 9[8? bb=Lw #^sj[oF 6=O}MMw zTfs;im
+  c4< OK TELL
+  c8< PRIV alice 9[8? bb=Lw #^sj[oF 6=O}MMw zTfs;im
+c9> GET R_2 bad/x
+  c9< ERR GET invalid
+!shutdown
+  c1< BYE
+  c1<< EOF
+  c4< BYE
+  c4<< EOF
+  c6< BYE
+  c6<< EOF
+  c7< BYE
+  c7<< EOF
+  c8< BYE
+  c8<< EOF
+  c9< BYE
+  c9<< EOF
+  exit 0
